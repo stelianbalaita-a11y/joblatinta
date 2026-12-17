@@ -1,0 +1,156 @@
+:root {
+  --fundal: #f6f7f9;
+  --card: #ffffff;
+  --text: #1a1d23;
+  --text-2: #5b6270;
+  --linie: #e3e6eb;
+  --accent: #0f6b5c;
+  --accent-deschis: #e3f2ef;
+  --atentie: #8a5a00;
+  --atentie-fundal: #fff4dc;
+  --raza: 12px;
+  --umbra: 0 1px 2px rgba(16, 24, 40, .06), 0 1px 3px rgba(16, 24, 40, .08);
+}
+
+* { box-sizing: border-box; }
+html { -webkit-text-size-adjust: 100%; }
+body {
+  margin: 0;
+  font-family: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+  font-size: 16px;
+  line-height: 1.5;
+  color: var(--text);
+  background: var(--fundal);
+}
+a { color: var(--accent); }
+h1, h2, h3 { line-height: 1.25; margin: 0 0 .5rem; }
+button, input, select { font: inherit; }
+
+/* ---------- antet ---------- */
+.antet {
+  position: sticky; top: 0; z-index: 10;
+  background: var(--card);
+  border-bottom: 1px solid var(--linie);
+}
+.antet-interior {
+  max-width: 1200px; margin: 0 auto; padding: .75rem 1rem;
+  display: flex; align-items: center; gap: 1.5rem;
+}
+.logo { font-weight: 800; font-size: 1.2rem; color: var(--text); text-decoration: none; }
+.logo span { color: var(--accent); }
+.meniu { display: flex; gap: 1rem; margin-left: auto; }
+.meniu a { color: var(--text-2); text-decoration: none; font-weight: 500; }
+.meniu a[aria-current="page"] { color: var(--accent); }
+
+.banner-demo {
+  background: var(--atentie-fundal); color: var(--atentie);
+  text-align: center; padding: .5rem 1rem; font-size: .9rem;
+}
+
+/* ---------- pagină ---------- */
+.continut { max-width: 1200px; margin: 0 auto; padding: 1.5rem 1rem 3rem; }
+.intro p { color: var(--text-2); margin: 0 0 1rem; }
+
+.cautare {
+  display: flex; gap: .5rem; margin-bottom: 1rem;
+}
+.cautare input {
+  flex: 1; padding: .75rem 1rem;
+  border: 1px solid var(--linie); border-radius: var(--raza); background: var(--card);
+}
+
+.filtre { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1rem; }
+.filtre select, .filtre label.comutator {
+  padding: .5rem .75rem; border: 1px solid var(--linie); border-radius: 999px;
+  background: var(--card); color: var(--text);
+}
+.filtre label.comutator { display: inline-flex; align-items: center; gap: .4rem; cursor: pointer; }
+
+.bara-rezultate {
+  display: flex; justify-content: space-between; align-items: center;
+  color: var(--text-2); font-size: .9rem; margin-bottom: .75rem;
+}
+
+.explorare { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 1rem; align-items: start; }
+@media (max-width: 860px) { .explorare { grid-template-columns: 1fr; } }
+
+/* ---------- carduri ---------- */
+.lista { display: flex; flex-direction: column; gap: .75rem; }
+.card-job {
+  background: var(--card); border: 1px solid var(--linie); border-radius: var(--raza);
+  padding: 1rem; box-shadow: var(--umbra); cursor: pointer; text-align: left; width: 100%;
+  color: inherit;
+}
+.card-job:hover, .card-job[aria-selected="true"] { border-color: var(--accent); }
+.card-job h3 { font-size: 1.05rem; margin-bottom: .15rem; }
+.card-job .angajator { color: var(--text-2); font-size: .9rem; }
+.card-job .salariu { font-weight: 600; margin: .5rem 0; }
+.potrivire {
+  float: right; background: var(--accent-deschis); color: var(--accent);
+  font-weight: 700; font-size: .85rem; padding: .15rem .5rem; border-radius: 999px;
+}
+
+.etichete { display: flex; flex-wrap: wrap; gap: .35rem; }
+.eticheta {
+  font-size: .8rem; padding: .1rem .5rem; border-radius: 999px;
+  background: var(--fundal); border: 1px solid var(--linie); color: var(--text-2);
+}
+.eticheta.atentie { background: var(--atentie-fundal); border-color: transparent; color: var(--atentie); }
+.eticheta.accent { background: var(--accent-deschis); border-color: transparent; color: var(--accent); }
+
+/* ---------- detaliu ---------- */
+.detaliu {
+  position: sticky; top: 4.5rem;
+  background: var(--card); border: 1px solid var(--linie); border-radius: var(--raza);
+  padding: 1.25rem; box-shadow: var(--umbra);
+  max-height: calc(100vh - 6rem); overflow: auto;
+}
+@media (max-width: 860px) { .detaliu { position: static; max-height: none; } }
+.detaliu .gol { color: var(--text-2); }
+.detaliu section { margin-top: 1rem; }
+.detaliu h4 { margin: 0 0 .25rem; font-size: .95rem; }
+.detaliu ul { margin: 0; padding-left: 1.2rem; }
+.fapte { display: grid; grid-template-columns: auto 1fr; gap: .25rem 1rem; font-size: .92rem; margin-top: .75rem; }
+.fapte dt { color: var(--text-2); }
+.fapte dd { margin: 0; }
+.explicatii li { list-style: none; margin-left: -1.2rem; }
+.sursa { font-size: .85rem; color: var(--text-2); margin-top: 1rem; border-top: 1px solid var(--linie); padding-top: .75rem; }
+
+.actiuni { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
+.buton {
+  display: inline-block; padding: .65rem 1.1rem; border-radius: var(--raza);
+  border: 1px solid var(--accent); background: var(--accent); color: #fff;
+  font-weight: 600; text-decoration: none; cursor: pointer;
+}
+.buton.secundar { background: var(--card); color: var(--accent); }
+.buton:focus-visible, .card-job:focus-visible, input:focus-visible, select:focus-visible {
+  outline: 3px solid #7cc4b6; outline-offset: 2px;
+}
+
+/* ---------- profil ---------- */
+.formular {
+  max-width: 640px; background: var(--card); border: 1px solid var(--linie);
+  border-radius: var(--raza); padding: 1.5rem; box-shadow: var(--umbra);
+}
+.pasi { display: flex; gap: .5rem; margin-bottom: 1.25rem; }
+.pas { flex: 1; height: 6px; border-radius: 3px; background: var(--linie); }
+.pas.activ { background: var(--accent); }
+.camp { display: flex; flex-direction: column; gap: .3rem; margin-bottom: 1rem; }
+.camp label { font-weight: 600; font-size: .92rem; }
+.camp .ajutor { color: var(--text-2); font-size: .85rem; }
+.camp input, .camp select {
+  padding: .6rem .75rem; border: 1px solid var(--linie); border-radius: 8px; background: #fff;
+}
+.optiuni { display: flex; flex-wrap: wrap; gap: .5rem; }
+.optiuni label { display: inline-flex; gap: .35rem; align-items: center; font-weight: 400; }
+
+.subsol { text-align: center; color: var(--text-2); font-size: .85rem; padding: 2rem 1rem; }
+.ascuns { display: none !important; }
+
+@media (max-width: 520px) {
+  .antet-interior { gap: .75rem; }
+  .meniu { gap: .75rem; font-size: .92rem; }
+  .meniu a { white-space: nowrap; }
+  .bara-rezultate { flex-wrap: wrap; gap: .5rem; }
+  .filtre select { flex: 1 1 45%; }
+}

@@ -1,0 +1,83 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>JobLaȚintă: locuri de muncă din România și remote</title>
+  <meta name="description" content="Caută rapid locuri de muncă din România, remote și internaționale. Fiecare anunț are link către sursa originală.">
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <header class="antet">
+    <div class="antet-interior">
+      <a class="logo" href="index.html">JobLa<span>Țintă</span></a>
+      <nav class="meniu" aria-label="Meniu principal">
+        <a href="index.html" aria-current="page">Explorează</a>
+        <a href="profil.html">Profilul meu</a>
+        <a href="despre.html">Despre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="continut">
+    <div class="intro">
+      <h1>Găsește jobul potrivit</h1>
+      <p id="intro-profil">Completează <a href="profil.html">profilul în 3 pași</a> ca să vezi cât de bine ți se potrivește fiecare anunț și de ce.</p>
+    </div>
+
+    <form class="cautare" role="search" onsubmit="return false">
+      <input id="q" type="search" aria-label="Caută locuri de muncă" placeholder="Funcție, competență sau angajator…" autocomplete="off">
+    </form>
+
+    <div class="filtre" aria-label="Filtre">
+      <select id="f-categorie" aria-label="Domeniu"><option value="">Toate domeniile</option></select>
+      <select id="f-judet" aria-label="Județ"><option value="">Toate județele</option></select>
+      <select id="f-mod" aria-label="Mod de lucru">
+        <option value="">Orice mod de lucru</option>
+        <option value="remote">Remote</option>
+        <option value="hibrid">Hibrid</option>
+        <option value="sediu">La sediu</option>
+      </select>
+      <select id="f-salariu" aria-label="Salariu">
+        <option value="">Orice salariu</option>
+        <option value="0-3000">Sub 3.000 lei net</option>
+        <option value="3000-4000">3.000–4.000 lei net</option>
+        <option value="4000-5000">4.000–5.000 lei net</option>
+        <option value="5000-6000">5.000–6.000 lei net</option>
+        <option value="6000-8000">6.000–8.000 lei net</option>
+        <option value="8000-10000">8.000–10.000 lei net</option>
+        <option value="10000-">Peste 10.000 lei net</option>
+        <option value="negociabil">Salariu negociabil</option>
+        <option value="nepublicat">Salariu nepublicat</option>
+      </select>
+      <label class="comutator"><input type="checkbox" id="f-international"> Proiecte internaționale</label>
+    </div>
+
+    <div class="bara-rezultate">
+      <span id="numar" aria-live="polite"></span>
+      <label>Ordonează:
+        <select id="ordine">
+          <option value="noi">Cele mai noi</option>
+          <option value="potrivire">Potrivire cu profilul</option>
+        </select>
+      </label>
+    </div>
+
+    <div class="explorare">
+      <div class="lista" id="lista" role="listbox" aria-label="Locuri de muncă"></div>
+      <aside class="detaliu" id="detaliu" aria-live="polite">
+        <p class="gol">Alege un anunț din listă ca să vezi detaliile.</p>
+      </aside>
+    </div>
+  </main>
+
+  <footer class="subsol">
+    JobLaȚintă nu aplică în numele tău și nu trimite CV-uri. Aplicarea se face pe site-ul sursei originale.
+    · <a href="despre.html#confidentialitate">Confidențialitate</a>
+  </footer>
+
+  <script src="js/date-demo.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/explorare.js"></script>
+</body>
+</html>

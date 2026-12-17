@@ -1,0 +1,105 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Profilul meu | JobLaȚintă</title>
+  <link rel="stylesheet" href="css/stil.css">
+</head>
+<body>
+  <header class="antet">
+    <div class="antet-interior">
+      <a class="logo" href="index.html">JobLa<span>Țintă</span></a>
+      <nav class="meniu" aria-label="Meniu principal">
+        <a href="index.html">Explorează</a>
+        <a href="profil.html" aria-current="page">Profilul meu</a>
+        <a href="despre.html">Despre</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="continut">
+    <form class="formular" id="formular" novalidate>
+      <div class="pasi" aria-hidden="true"><div class="pas"></div><div class="pas"></div><div class="pas"></div></div>
+      <p class="ajutor" id="eticheta-pas"></p>
+
+      <fieldset data-pas="1" style="border:0;padding:0;margin:0">
+        <h1>Ce cauți?</h1>
+        <div class="camp">
+          <label for="functie">Funcția dorită</label>
+          <input id="functie" name="functie" placeholder="ex. contabil, programator, șofer">
+        </div>
+        <div class="camp">
+          <label for="nivel_experienta">Experiența ta</label>
+          <select id="nivel_experienta" name="nivel_experienta">
+            <option value="">Aleg mai târziu</option>
+            <option value="fara_experienta">Fără experiență</option>
+            <option value="junior">Junior (sub 2 ani)</option>
+            <option value="mid">Mid (2–5 ani)</option>
+            <option value="senior">Senior (peste 5 ani)</option>
+            <option value="lead">Lead / coordonare</option>
+            <option value="management">Management</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset data-pas="2" style="border:0;padding:0;margin:0" class="ascuns">
+        <h1>Ce știi să faci?</h1>
+        <div class="camp">
+          <label for="competente">Competențe</label>
+          <input id="competente" name="competente" placeholder="ex. Excel, SQL, limba germană, permis C+E">
+          <span class="ajutor">Separă competențele prin virgulă. Le folosim doar ca să calculăm potrivirea.</span>
+        </div>
+        <div class="camp">
+          <label for="studii">Studii</label>
+          <select id="studii" name="studii">
+            <option value="">Aleg mai târziu</option>
+            <option value="gimnaziu">Gimnaziu</option>
+            <option value="profesionala">Școală profesională</option>
+            <option value="liceu">Liceu</option>
+            <option value="postliceala">Postliceală</option>
+            <option value="superioare">Studii superioare</option>
+            <option value="master">Master / doctorat</option>
+          </select>
+        </div>
+      </fieldset>
+
+      <fieldset data-pas="3" style="border:0;padding:0;margin:0" class="ascuns">
+        <h1>Unde și cum vrei să lucrezi?</h1>
+        <div class="camp">
+          <label for="judet">Județul tău</label>
+          <select id="judet" name="judet"><option value="">Oricare</option></select>
+        </div>
+        <div class="camp">
+          <span class="eticheta-grup" style="font-weight:600;font-size:.92rem">Mod de lucru acceptat</span>
+          <div class="optiuni">
+            <label><input type="checkbox" name="mod_lucru" value="remote" checked> Remote</label>
+            <label><input type="checkbox" name="mod_lucru" value="hibrid" checked> Hibrid</label>
+            <label><input type="checkbox" name="mod_lucru" value="sediu" checked> La sediu</label>
+          </div>
+        </div>
+        <div class="camp">
+          <label for="salariu_min">Salariul minim dorit (lei net pe lună)</label>
+          <input id="salariu_min" name="salariu_min" type="number" min="0" step="100" inputmode="numeric">
+        </div>
+        <div class="camp">
+          <div class="optiuni">
+            <label><input type="checkbox" name="relocare"> Accept relocare în alt județ</label>
+          </div>
+        </div>
+        <p class="ajutor">Profilul se salvează doar în acest browser. Nu îl trimitem nicăieri și îl poți șterge oricând.</p>
+      </fieldset>
+
+      <div class="actiuni">
+        <button type="button" class="buton secundar" id="inapoi">Înapoi</button>
+        <button type="submit" class="buton" id="inainte">Continuă</button>
+      </div>
+      <p><button type="button" class="buton secundar ascuns" id="sterge">Șterge profilul</button></p>
+    </form>
+  </main>
+
+  <script src="js/date-demo.js"></script>
+  <script src="js/comun.js"></script>
+  <script src="js/profil.js"></script>
+</body>
+</html>

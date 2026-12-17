@@ -4,7 +4,7 @@ Platformă web de recrutare și căutare a locurilor de muncă din România (toa
 
 Anunțurile sunt colectate automat din surse autorizate, apoi validate, clasificate și deduplicate. Baza de date se actualizează zilnic, inclusiv în weekend. Fiecare anunț publicat păstrează linkul către sursa originală.
 
-> **Stadiu:** specificație. Codul nu este încă scris. Deciziile deschise sunt în [`INTREBARI.md`](INTREBARI.md).
+> **Stadiu:** specificație + MVP static în `site/` (vezi [`docs/MVP.md`](docs/MVP.md)). Agenții nu sunt încă implementați. Deciziile deschise sunt în [`INTREBARI.md`](INTREBARI.md).
 
 ## Structura documentației
 
@@ -31,7 +31,8 @@ docs/
 │   ├── TAXONOMIE.md
 │   ├── SALARII.md
 │   └── SURSE.md
-└── ADMIN.md                        # panoul de administrare
+├── ADMIN.md                        # panoul de administrare
+└── MVP.md                          # versiunea minimă a site-ului
 ```
 
 ## Fluxul unei rulări zilnice
