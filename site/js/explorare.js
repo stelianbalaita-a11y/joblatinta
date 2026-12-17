@@ -1,6 +1,7 @@
 // Pagina „Explorează”: căutare, filtre, listă, detaliu.
 (function () {
-  const joburi = window.JOBURI || [];
+  // Decizie: anunțurile neverificate nu apar deloc (docs/DECIZII.md).
+  const joburi = (window.JOBURI || []).filter(j => j.stare_verificare === "verificat");
   const profil = citesteProfil();
   const $ = id => document.getElementById(id);
   let selectat = null;
