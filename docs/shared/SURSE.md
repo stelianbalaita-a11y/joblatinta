@@ -1,0 +1,37 @@
+---
+name: surse
+description: Registrul surselor de colectare ale JobLaȚintă, cu statutul juridic și tehnic de verificat pentru fiecare.
+---
+
+# Registrul surselor
+
+> **Important.** Statutul juridic și tehnic de mai jos **nu este verificat**. Nu am confirmat termenii actuali de utilizare și nici existența unor API-uri publice pentru aceste platforme. Termenii se pot schimba oricând. Înainte de activarea unei surse, cineva trebuie să citească termenii actuali și, ideal, să obțină acordul scris al platformei. Toate sursele pornesc cu `activ = false`.
+
+## Câmpuri în tabelul `surse`
+
+`id`, `nume`, `tip` (agregator / board / angajator / agentie / public), `metoda` (`api`, `feed_xml`, `feed_json`, `parteneriat`, `scraping_permis`, `manual`), `url_baza`, `activ`, `stare_juridica` (`neverificat`, `permis`, `permis_cu_conditii`, `interzis`), `conditii_utilizare` (text: ce putem afișa, cât text, atribuire), `limita_rata` (cereri/minut), `respecta_robots` (bool), `frecventa`, `prioritate_dedup` (sursa preferată la duplicate), `contact_partener`, `data_ultimei_revizuiri_juridice`.
+
+## Sursele din specificație: ce trebuie verificat
+
+| Sursă | Observații (neconfirmate) | De verificat |
+|---|---|---|
+| **eJobs** | Nu am informații sigure despre un API public. | Termeni de utilizare; posibil parteneriat sau feed pentru agregatori |
+| **BestJobs** | Idem. | Idem |
+| **LinkedIn Jobs** | Cred că termenii LinkedIn interzic scraping-ul automat și că accesul la datele de joburi e restrâns la parteneri aprobați. Nu pot confirma condițiile actuale. | Recomand să **nu** se colecteze automat fără acord explicit |
+| **Hipo** | Nu am informații sigure. | Termeni; parteneriat |
+| **OLX Locuri de muncă** | Nu am informații sigure despre un API pentru anunțuri de joburi. Anunțurile OLX pot fi publicate de persoane fizice, deci risc mai mare de date personale (R4). | Termeni; filtrare suplimentară a datelor personale |
+| **ANOFM** | Instituție publică; publică locuri de muncă vacante. Nu am verificat dacă există un set de date deschis (ex. pe data.gov.ro) sau ce licență are. | Existența unui set de date deschis și licența; activare doar dacă se dorește sectorul public |
+| **Site-uri de cariere ale angajatorilor** | Multe folosesc platforme ATS (ex. Workday, SmartRecruiters, Greenhouse, Lever, Teamtailor), unele cu feeduri sau API-uri publice de joburi. | Lista de angajatori țintă; termenii fiecărui ATS |
+| **Agenții de recrutare** | Pot oferi feed direct (XML/JSON) prin parteneriat. | Parteneriate |
+| **Publicare directă** | Angajatorii își publică singuri anunțurile pe JobLaȚintă. Este cea mai sigură sursă juridic. | Decizie de produs (vezi `INTREBARI.md`) |
+
+## Formate de feed utile
+- Feed XML/JSON de joburi, cel mai simplu pentru parteneriate.
+- Marcaj `schema.org/JobPosting` pe paginile angajatorilor. Extragerea lui e mult mai robustă decât parsarea HTML-ului.
+
+## Reguli de colectare
+1. Fără autentificare cu conturi false și fără ocolirea captcha sau a blocărilor.
+2. User-Agent identificabil, cu pagină de contact pentru administratorii site-urilor.
+3. Se respectă limita de rată și `robots.txt`.
+4. La `SOURCE_BLOCKED` sau la o cerere de încetare, sursa se dezactivează imediat și se anunță adminul.
+5. Cât text din descriere se afișează depinde de `conditii_utilizare`. Implicit: rezumat și link spre original.
