@@ -1,0 +1,276 @@
+{
+ "nota": "Coordonate APROXIMATE ale centrului localităților (precizie de ordinul kilometrilor), scrise de mână pentru demonstrație. Într-un sistem real se folosește nomenclatorul SIRUTA oficial și coordonate verificate.",
+ "judete": {
+  "B": "București",
+  "CJ": "Cluj",
+  "TM": "Timiș",
+  "IS": "Iași",
+  "CT": "Constanța",
+  "BV": "Brașov",
+  "DJ": "Dolj",
+  "GL": "Galați",
+  "PH": "Prahova",
+  "BH": "Bihor",
+  "SB": "Sibiu",
+  "AG": "Argeș",
+  "BC": "Bacău",
+  "AR": "Arad",
+  "MS": "Mureș",
+  "MM": "Maramureș",
+  "BZ": "Buzău",
+  "SV": "Suceava",
+  "SM": "Satu Mare",
+  "VL": "Vâlcea",
+  "IF": "Ilfov",
+  "AB": "Alba",
+  "HD": "Hunedoara",
+  "SJ": "Sălaj",
+  "DB": "Dâmbovița",
+  "VN": "Vrancea"
+ },
+ "localitati": [
+  {
+   "nume": "București",
+   "judet_cod": "B",
+   "judet": "București",
+   "lat": 44.43,
+   "lng": 26.1,
+   "aliase": [
+    "bucuresti",
+    "buc.",
+    "sector 1",
+    "sector 2",
+    "sector 3",
+    "sector 4",
+    "sector 5",
+    "sector 6"
+   ]
+  },
+  {
+   "nume": "Cluj-Napoca",
+   "judet_cod": "CJ",
+   "judet": "Cluj",
+   "lat": 46.77,
+   "lng": 23.59,
+   "aliase": []
+  },
+  {
+   "nume": "Timișoara",
+   "judet_cod": "TM",
+   "judet": "Timiș",
+   "lat": 45.75,
+   "lng": 21.23,
+   "aliase": []
+  },
+  {
+   "nume": "Iași",
+   "judet_cod": "IS",
+   "judet": "Iași",
+   "lat": 47.16,
+   "lng": 27.59,
+   "aliase": []
+  },
+  {
+   "nume": "Constanța",
+   "judet_cod": "CT",
+   "judet": "Constanța",
+   "lat": 44.18,
+   "lng": 28.65,
+   "aliase": []
+  },
+  {
+   "nume": "Brașov",
+   "judet_cod": "BV",
+   "judet": "Brașov",
+   "lat": 45.65,
+   "lng": 25.6,
+   "aliase": []
+  },
+  {
+   "nume": "Craiova",
+   "judet_cod": "DJ",
+   "judet": "Dolj",
+   "lat": 44.32,
+   "lng": 23.8,
+   "aliase": []
+  },
+  {
+   "nume": "Galați",
+   "judet_cod": "GL",
+   "judet": "Galați",
+   "lat": 45.43,
+   "lng": 28.05,
+   "aliase": []
+  },
+  {
+   "nume": "Ploiești",
+   "judet_cod": "PH",
+   "judet": "Prahova",
+   "lat": 44.94,
+   "lng": 26.03,
+   "aliase": []
+  },
+  {
+   "nume": "Oradea",
+   "judet_cod": "BH",
+   "judet": "Bihor",
+   "lat": 47.05,
+   "lng": 21.93,
+   "aliase": []
+  },
+  {
+   "nume": "Sibiu",
+   "judet_cod": "SB",
+   "judet": "Sibiu",
+   "lat": 45.8,
+   "lng": 24.15,
+   "aliase": []
+  },
+  {
+   "nume": "Pitești",
+   "judet_cod": "AG",
+   "judet": "Argeș",
+   "lat": 44.86,
+   "lng": 24.87,
+   "aliase": []
+  },
+  {
+   "nume": "Bacău",
+   "judet_cod": "BC",
+   "judet": "Bacău",
+   "lat": 46.57,
+   "lng": 26.91,
+   "aliase": []
+  },
+  {
+   "nume": "Arad",
+   "judet_cod": "AR",
+   "judet": "Arad",
+   "lat": 46.18,
+   "lng": 21.31,
+   "aliase": []
+  },
+  {
+   "nume": "Târgu Mureș",
+   "judet_cod": "MS",
+   "judet": "Mureș",
+   "lat": 46.54,
+   "lng": 24.56,
+   "aliase": []
+  },
+  {
+   "nume": "Baia Mare",
+   "judet_cod": "MM",
+   "judet": "Maramureș",
+   "lat": 47.66,
+   "lng": 23.57,
+   "aliase": []
+  },
+  {
+   "nume": "Buzău",
+   "judet_cod": "BZ",
+   "judet": "Buzău",
+   "lat": 45.15,
+   "lng": 26.82,
+   "aliase": []
+  },
+  {
+   "nume": "Suceava",
+   "judet_cod": "SV",
+   "judet": "Suceava",
+   "lat": 47.65,
+   "lng": 26.26,
+   "aliase": []
+  },
+  {
+   "nume": "Satu Mare",
+   "judet_cod": "SM",
+   "judet": "Satu Mare",
+   "lat": 47.79,
+   "lng": 22.88,
+   "aliase": []
+  },
+  {
+   "nume": "Râmnicu Vâlcea",
+   "judet_cod": "VL",
+   "judet": "Vâlcea",
+   "lat": 45.1,
+   "lng": 24.37,
+   "aliase": []
+  },
+  {
+   "nume": "Voluntari",
+   "judet_cod": "IF",
+   "judet": "Ilfov",
+   "lat": 44.49,
+   "lng": 26.18,
+   "aliase": []
+  },
+  {
+   "nume": "Otopeni",
+   "judet_cod": "IF",
+   "judet": "Ilfov",
+   "lat": 44.55,
+   "lng": 26.07,
+   "aliase": []
+  },
+  {
+   "nume": "Florești",
+   "judet_cod": "CJ",
+   "judet": "Cluj",
+   "lat": 46.75,
+   "lng": 23.49,
+   "aliase": []
+  },
+  {
+   "nume": "Alba Iulia",
+   "judet_cod": "AB",
+   "judet": "Alba",
+   "lat": 46.07,
+   "lng": 23.58,
+   "aliase": []
+  },
+  {
+   "nume": "Deva",
+   "judet_cod": "HD",
+   "judet": "Hunedoara",
+   "lat": 45.88,
+   "lng": 22.91,
+   "aliase": []
+  },
+  {
+   "nume": "Zalău",
+   "judet_cod": "SJ",
+   "judet": "Sălaj",
+   "lat": 47.19,
+   "lng": 23.06,
+   "aliase": []
+  },
+  {
+   "nume": "Târgoviște",
+   "judet_cod": "DB",
+   "judet": "Dâmbovița",
+   "lat": 44.93,
+   "lng": 25.46,
+   "aliase": []
+  },
+  {
+   "nume": "Focșani",
+   "judet_cod": "VN",
+   "judet": "Vrancea",
+   "lat": 45.7,
+   "lng": 27.18,
+   "aliase": []
+  }
+ ],
+ "ambigue": [
+  {
+   "nume": "Sânpetru",
+   "candidati": [
+    "Brașov",
+    "Hunedoara"
+   ],
+   "nota": "Exemplu pentru ambiguitate (de verificat în SIRUTA)."
+  }
+ ]
+}

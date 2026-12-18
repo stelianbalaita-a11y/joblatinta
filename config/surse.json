@@ -1,0 +1,21 @@
+{
+  "nota": "Toate sursele de mai jos sunt FICTIVE, create pentru proiectul de examen. Acordurile sunt simulate. Într-o utilizare reală, fiecare sursă are nevoie de acord scris sau de feed cu termeni care permit reutilizarea (regula R7).",
+  "surse": [
+    {"id": "ex_angajator_a", "nume": "Feed angajatori (exemplu)", "tip": "angajator", "metoda": "feed_json", "formatul": "json",
+     "activ": true, "stare_juridica": "permis_cu_conditii", "prioritate_dedup": 3, "limita_rata_pe_minut": 30,
+     "conditii_utilizare": "Acord SIMULAT: titlu, rezumat și link către original; actualizare zilnică; eliminare la cerere în 24 h.",
+     "data_ultimei_revizuiri_juridice": "2026-12-18"},
+    {"id": "ex_agentie_b", "nume": "Agenție de recrutare (exemplu)", "tip": "agentie", "metoda": "feed_xml", "formatul": "xml",
+     "activ": true, "stare_juridica": "permis_cu_conditii", "prioritate_dedup": 2, "limita_rata_pe_minut": 30,
+     "conditii_utilizare": "Acord SIMULAT: feed XML oferit pentru terți, cu atribuire.",
+     "data_ultimei_revizuiri_juridice": "2026-12-18"},
+    {"id": "ex_cariere_c", "nume": "Portal de cariere (exemplu)", "tip": "angajator", "metoda": "schema_org_jobposting", "formatul": "html_jsonld",
+     "activ": true, "stare_juridica": "permis_cu_conditii", "prioritate_dedup": 1, "limita_rata_pe_minut": 20,
+     "conditii_utilizare": "Acord SIMULAT: marcaj schema.org/JobPosting, preluare cu link către original.",
+     "data_ultimei_revizuiri_juridice": "2026-12-18"},
+    {"id": "ex_neverificat_d", "nume": "Sursă cu termeni neverificați (exemplu)", "tip": "agregator", "metoda": "feed_json", "formatul": "json",
+     "activ": true, "stare_juridica": "neverificat", "prioritate_dedup": 1, "limita_rata_pe_minut": 10,
+     "conditii_utilizare": "NEVERIFICAT. Demonstrează regula R7: colectorul trebuie să refuze această sursă.",
+     "data_ultimei_revizuiri_juridice": null}
+  ]
+}

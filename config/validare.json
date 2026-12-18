@@ -1,0 +1,5 @@
+{
+  "tipare_frauda": ["taxa de (inscriere|participare|angajare|procesare)", "platesti", "trimite(ti)? bani", "western union", "investitie initiala", "date bancare", "numarul cardului", "\\bcnp\\b.*(trimite|comunic)"],
+  "tipare_discriminare": ["doar barbati", "doar femei", "doar baieti", "doar fete", "varsta (maxima|intre|pana la)", "fara copii", "etnie"],
+  "tipare_promisiuni_nerealiste": ["fara experienta.*(\\d{2}\\.?\\d{3}) ?lei", "castigi (rapid|usor)"]
+}

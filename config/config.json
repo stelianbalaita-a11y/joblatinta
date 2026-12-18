@@ -1,0 +1,13 @@
+{
+  "data_start": "2026-12-18",
+  "frecventa_actualizare": {"mod": "zilnic", "ora_utc": "03:00", "include_weekend": true},
+  "retentie": {"arhivare_dupa_zile": 90, "eligibil_stergere_dupa_luni": 24, "respins_eligibil_stergere_dupa_zile": 30,
+               "nota": "Nicio ștergere fizică automată: agentul DATABASE doar marchează `eligibil_stergere`."},
+  "monitor": {"esecuri_pentru_posibil_indisponibil": 2, "esecuri_pentru_expirat": 3, "ore_minime_pana_la_expirat": 48},
+  "erori": {"retry_maxim": 3, "backoff_secunde": [0, 0, 0], "prag_erori_sursa_procent": 30},
+  "validare": {"salariu_net_lunar_min": 500, "salariu_net_lunar_max": 100000, "descriere_min_caractere": 100,
+               "vechime_maxima_zile": 120, "afiseaza_neverificate": false},
+  "clasificare": {"prag_incredere": 0.55},
+  "duplicate": {"prag_sigur": 0.80, "prag_posibil": 0.65},
+  "salarii": {"ore_pe_luna": 168, "mod_banda": "toate_atinse", "ia_in_filtre_estimari": true}
+}

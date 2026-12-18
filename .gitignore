@@ -1,0 +1,4 @@
+data/
+admin/data.js
+__pycache__/
+*.pyc

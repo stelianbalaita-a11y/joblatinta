@@ -1,0 +1,245 @@
+{
+ "nota": "Taxonomia este date, nu cod: se editează din administrare (sau direct în acest fișier). `activ=false` dezactivează o categorie fără s-o șteargă.",
+ "categorii": [
+  {
+   "id": "admin",
+   "nume": "Administrație și secretariat",
+   "activ": true,
+   "cuvinte_cheie": [
+    "secretar",
+    "asistent manager",
+    "office manager",
+    "receptioner",
+    "operator date",
+    "administrativ"
+   ]
+  },
+  {
+   "id": "hr",
+   "nume": "Resurse umane și salarizare",
+   "activ": true,
+   "cuvinte_cheie": [
+    "hr",
+    "resurse umane",
+    "recrutor",
+    "recrutare",
+    "salarizare",
+    "payroll",
+    "human resources"
+   ]
+  },
+  {
+   "id": "finante",
+   "nume": "Contabilitate și finanțe",
+   "activ": true,
+   "cuvinte_cheie": [
+    "contabil",
+    "contabilitate",
+    "financiar",
+    "audit",
+    "accountant",
+    "controller",
+    "analist financiar"
+   ]
+  },
+  {
+   "id": "it",
+   "nume": "IT și telecomunicații",
+   "activ": true,
+   "cuvinte_cheie": [
+    "programator",
+    "developer",
+    "python",
+    "java",
+    "software",
+    "qa",
+    "tester",
+    "devops",
+    "sql",
+    "data engineer",
+    "sistem it",
+    "helpdesk",
+    "project manager it"
+   ]
+  },
+  {
+   "id": "inginerie",
+   "nume": "Inginerie și tehnic",
+   "activ": true,
+   "cuvinte_cheie": [
+    "inginer",
+    "mentenanta",
+    "automatizari",
+    "proiectant",
+    "electrician",
+    "mecanic",
+    "tehnician"
+   ]
+  },
+  {
+   "id": "productie",
+   "nume": "Producție și industrie",
+   "activ": true,
+   "cuvinte_cheie": [
+    "operator productie",
+    "cnc",
+    "sudor",
+    "asamblare",
+    "muncitor productie",
+    "linie productie"
+   ]
+  },
+  {
+   "id": "logistica",
+   "nume": "Logistică și transport",
+   "activ": true,
+   "cuvinte_cheie": [
+    "sofer",
+    "curier",
+    "depozitar",
+    "stivuitorist",
+    "logistica",
+    "transport",
+    "dispecer",
+    "livrator",
+    "driver",
+    "depozit"
+   ]
+  },
+  {
+   "id": "vanzari",
+   "nume": "Vânzări și comerț",
+   "activ": true,
+   "cuvinte_cheie": [
+    "agent vanzari",
+    "vanzator",
+    "casier",
+    "cashier",
+    "retail",
+    "key account",
+    "sales",
+    "magazin",
+    "manager vanzari"
+   ]
+  },
+  {
+   "id": "marketing",
+   "nume": "Marketing și publicitate",
+   "activ": true,
+   "cuvinte_cheie": [
+    "marketing",
+    "social media",
+    "copywriter",
+    "seo",
+    "brand",
+    "content",
+    "publicitate"
+   ]
+  },
+  {
+   "id": "constructii",
+   "nume": "Construcții și instalații",
+   "activ": true,
+   "cuvinte_cheie": [
+    "zidar",
+    "instalator",
+    "constructii",
+    "dulgher",
+    "fierar betonist",
+    "diriginte santier",
+    "finisaje"
+   ]
+  },
+  {
+   "id": "horeca",
+   "nume": "HoReCa și turism",
+   "activ": true,
+   "cuvinte_cheie": [
+    "bucatar",
+    "ospatar",
+    "barman",
+    "hotel",
+    "restaurant",
+    "cameriste",
+    "turism"
+   ]
+  },
+  {
+   "id": "medical",
+   "nume": "Medicină și sănătate",
+   "activ": true,
+   "cuvinte_cheie": [
+    "asistent medical",
+    "medic",
+    "farmacist",
+    "infirmier",
+    "stomatolog",
+    "kinetoterapeut",
+    "pacienti"
+   ]
+  },
+  {
+   "id": "educatie",
+   "nume": "Educație și formare",
+   "activ": true,
+   "cuvinte_cheie": [
+    "profesor",
+    "invatator",
+    "educator",
+    "formator",
+    "trainer",
+    "meditatii"
+   ]
+  },
+  {
+   "id": "juridic",
+   "nume": "Juridic",
+   "activ": true,
+   "cuvinte_cheie": [
+    "avocat",
+    "jurist",
+    "consilier juridic",
+    "legal counsel",
+    "notar"
+   ]
+  },
+  {
+   "id": "management",
+   "nume": "Management și coordonare",
+   "activ": true,
+   "cuvinte_cheie": [
+    "director",
+    "team leader",
+    "sef departament",
+    "coordonator",
+    "project manager"
+   ]
+  },
+  {
+   "id": "call_center",
+   "nume": "Call center și relații cu clienții",
+   "activ": true,
+   "cuvinte_cheie": [
+    "call center",
+    "customer support",
+    "relatii clienti",
+    "operator call",
+    "suport clienti",
+    "customer service"
+   ]
+  },
+  {
+   "id": "necalificat",
+   "nume": "Muncă necalificată",
+   "activ": true,
+   "cuvinte_cheie": [
+    "muncitor necalificat",
+    "curatenie",
+    "ajutor",
+    "paznic",
+    "om de serviciu",
+    "manipulant"
+   ]
+  }
+ ]
+}

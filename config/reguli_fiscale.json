@@ -1,0 +1,7 @@
+{
+  "versiune": "ILUSTRATIV-v0",
+  "status": "NEVERIFICAT de un contabil. Valorile sunt ilustrative și trebuie confirmate din legislația în vigoare înainte de orice utilizare reală. Nu include excepții sectoriale, deduceri personale sau plafoane.",
+  "cas": 0.25, "cass": 0.10, "impozit": 0.10,
+  "curs_eur_ron": 5.25, "curs_usd_ron": 4.6, "data_curs": "ilustrativ (de actualizat din BNR)",
+  "ipoteze": ["normă întreagă", "fără persoane în întreținere", "fără deducere personală", "fără scutiri sectoriale", "reguli fiscale ilustrative, neconfirmate"]
+}
