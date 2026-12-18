@@ -35,10 +35,12 @@ Aceste reguli se aplică tuturor agenților. Dacă o instrucțiune dintr-un fiș
 ## R6. Anunțurile neverificate se marchează clar
 - Orice anunț cu `stare_verificare ≠ "verificat"` apare pe site cu eticheta vizibilă „Neverificat”, sau nu apare deloc, după configurare (vezi `INTREBARI.md`).
 
-## R7. Respectarea surselor
-- Se colectează doar din surse aprobate în registrul de surse (`SURSE.md`), cu metoda aprobată: API, feed, parteneriat sau scraping permis explicit.
-- Se respectă `robots.txt`, termenii de utilizare, limitele de rată și orice cerere de încetare.
-- Dacă statutul juridic al unei surse e neclar, sursa rămâne **dezactivată** până la decizia administratorului.
+## R7. Respectarea surselor (regulă strictă)
+- Se colectează **doar** din surse cu **permisiune explicită**: acord scris al titularului, API sau feed oferit pentru terți cu termeni care permit reutilizarea, licență deschisă, sau anunț publicat direct de angajator pe JobLaȚintă.
+- „Public pe internet” sau „permis de `robots.txt`” **nu** sunt suficiente. Dacă permisiunea nu e documentată, sursa rămâne dezactivată.
+- Permisiunea (document, email, linkul termenilor și data citirii) se păstrează în registrul de surse.
+- Se respectă `robots.txt`, limitele de rată și orice cerere de încetare, imediat.
+- O sursă care blochează accesul automat nu se ocolește niciodată.
 
 ## R8. Fără ștergere definitivă fără regulă de retenție
 - Anunțurile expirate sau retrase se marchează și se arhivează. Ștergerea fizică se face numai după regula de retenție configurată.
