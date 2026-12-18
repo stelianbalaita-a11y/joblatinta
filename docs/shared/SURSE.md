@@ -39,6 +39,20 @@ description: Registrul surselor de colectare ale JobLaȚintă, cu statutul jurid
 
 Constatările de mai sus sunt tehnice. Nicio sursă nu se activează până nu sunt citiți și acceptați termenii de utilizare.
 
+## Cei 5 angajatori privați mari (verificare tehnică, 2026-12-18)
+
+Alegere: Kaufland, Lidl, Banca Transilvania, OMV Petrom, Carrefour (după clasamente din presă; cifrele de salariați sunt orientative). Toate rămân `activ=false` până la decizia adminului.
+
+| Sursă | Constatări | Concluzie provizorie |
+|---|---|---|
+| Kaufland, `cariere.kaufland.ro` | `robots.txt` interzice doar `/cps/`. Există `sitemap-jobs.xml`. O pagină de job conține `JobPosting`. Am găsit doar politica de confidențialitate; **termeni de utilizare nu am găsit** | Tehnic potrivit. Termenii lipsesc, deci neconfirmat juridic |
+| Lidl, `cariere.lidl.ro` | La fel ca Kaufland (aceeași structură de site). Nu am găsit nicio pagină de termeni sau de confidențialitate la adresele încercate | Tehnic potrivit. Termeni negăsiți |
+| Banca Transilvania | `www.bancatransilvania.ro` a răspuns „Acces blocat / Access denied” pentru acest acces automat | **Nu colectăm.** Blocarea nu se ocolește. Eventual acord scris |
+| OMV Petrom | `robots.txt` nu interzice nimic. Pagina de joburi trimite la `careers.omv.com/Petrom/`, un alt site, neverificat. Pagina `omvpetrom.com` nu are `JobPosting` | De verificat `careers.omv.com` (host separat) |
+| Carrefour, `carrefour.ro/corporate/cariere` | `robots.txt` interzice doar zone de client și căutare. Pagina de cariere nu conține `JobPosting` în HTML; anunțurile se încarcă probabil dinamic | Neclar. De citit termenii și de văzut de unde vin anunțurile |
+
+Observație: „permis de robots.txt” și „date structurate publice” nu înseamnă acord de reutilizare. Termenii și dreptul asupra bazelor de date rămân de verificat de un jurist înainte de activare.
+
 ## Formate de feed utile
 - Feed XML/JSON de joburi, cel mai simplu pentru parteneriate.
 - Marcaj `schema.org/JobPosting` pe paginile angajatorilor. Extragerea lui e mult mai robustă decât parsarea HTML-ului.
