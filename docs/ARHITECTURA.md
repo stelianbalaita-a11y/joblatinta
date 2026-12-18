@@ -37,6 +37,9 @@ Cod: pachetul `agents/` (Python 3, doar biblioteca standard). Punct de intrare: 
 | **Experiență utilizator** | profil în 3 pași, filtre, scor cu explicații, distanță, pagini de recomandări, linkul sursei și data ultimei verificări pe fiecare anunț. |
 | **Idempotență** | ID = uuid5(sursă, id_extern); amprentă de conținut; o verificare/zi; a doua rulare în aceeași zi nu schimbă nimic (test: `test_idempotenta`). |
 
+## 2b. Reguli privind candidatul (R11–R16)
+Impuse de proprietarul proiectului, în `docs/shared/REGULI-OBLIGATORII.md`: AI analizează profilul doar pentru recomandări; scorurile sunt vizibile numai candidatului; fără clasamente sau transmiteri către angajatori; candidatul decide unde și când aplică; AI nu respinge persoane. Arhitectural: nu există parte de angajator, profilul nu părăsește browserul, agenții de pe server lucrează doar cu anunțuri. Verificat de `tests/test_reguli_candidat.py`.
+
 ## 3. Agenții (rol, modul, fișier de specificație)
 
 | # | Agent | Modul | Specificație |

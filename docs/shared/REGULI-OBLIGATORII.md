@@ -53,3 +53,25 @@ Aceste reguli se aplică tuturor agenților. Dacă o instrucțiune dintr-un fiș
 ## R10. GDPR
 - Minimizarea datelor, scop declarat, temei legal, drept de acces, rectificare și ștergere pentru utilizatori.
 - Jurnalele tehnice nu conțin date personale în clar dacă nu e necesar.
+
+## Reguli de arhitectură privind candidatul (impuse de proprietarul proiectului)
+
+## R11. AI doar pentru recomandări către candidat
+- Profilul candidatului este analizat exclusiv pentru a-i recomanda locuri de muncă. Nu se folosește pentru niciun alt scop (evaluare, profilare comercială, statistici despre persoane).
+
+## R12. Scorurile sunt vizibile numai candidatului
+- Recomandările și scorurile de compatibilitate se calculează și se afișează numai în browserul candidatului. Nu se stochează pe server, nu apar în panoul de administrare, în rapoarte sau în exporturi.
+
+## R13. Fără clasamente de candidați
+- Nu se generează clasamente, liste scurte sau scoruri de candidați pentru angajatori. Platforma nu are o interfață de angajator care să vadă candidați.
+
+## R14. Fără transmitere automată către angajatori
+- Nu se transmit automat CV-uri, profiluri sau scoruri către angajatori sau surse. Aplicarea se face numai pe site-ul sursei originale, la inițiativa candidatului.
+
+## R15. Candidatul decide unde și când aplică
+- Fără aplicare automată, fără „aplică la toate”, fără programare de aplicări, fără notificări care aplică sau trimit date în numele candidatului.
+
+## R16. AI nu respinge și nu elimină persoane
+- Niciun agent nu respinge, nu filtrează și nu elimină persoane dintr-un proces de recrutare. Agenții decid doar asupra **anunțurilor** (publicare, duplicat, expirare); decizia despre persoane aparține întotdeauna omului (angajatorul, în afara platformei).
+
+**Verificare automată:** `tests/test_reguli_candidat.py` (R11–R16) rulează în același set de teste. Orice funcționalitate nouă care atinge profilul candidatului trebuie să treacă prin aceste reguli înainte de implementare.
