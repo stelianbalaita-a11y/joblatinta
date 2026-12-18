@@ -10,6 +10,8 @@
   const f = document.getElementById("formular");
   const $ = id => document.getElementById(id);
   JUDETE.forEach(j => $("judet").add(new Option(j, j)));
+  ((window.CONFIG && window.CONFIG.localitati) || []).slice().sort((a, b) => a.nume.localeCompare(b.nume, "ro"))
+    .forEach(l => $("localitate").add(new Option(`${l.nume} (${l.judet})`, l.nume)));
   let pas = 1;
 
   // încarcă profilul existent
@@ -21,6 +23,10 @@
     $("studii").value = p.studii || "";
     $("judet").value = p.judet || "";
     $("salariu_min").value = p.salariu_min || "";
+    $("localitate").value = p.localitate || "";
+    $("distanta_max").value = String(p.distanta_max || 50);
+    $("norma").value = p.norma || "oricare";
+    $("tip_contract").value = p.tip_contract || "oricare";
     f.relocare.checked = !!p.relocare;
     f.querySelectorAll('[name="mod_lucru"]').forEach(c => { c.checked = (p.mod_lucru || []).includes(c.value); });
     $("sterge").classList.remove("ascuns");
@@ -31,7 +37,7 @@
     f.querySelectorAll(".pas").forEach((b, i) => b.classList.toggle("activ", i < pas));
     $("eticheta-pas").textContent = TITLURI[pas - 1];
     $("inapoi").classList.toggle("ascuns", pas === 1);
-    $("inainte").textContent = pas === 3 ? "Salvează și vezi joburile" : "Continuă";
+    $("inainte").textContent = pas === 3 ? "Salvează și vezi recomandările" : "Continuă";
   }
 
   $("inapoi").onclick = () => { pas--; arata(); };
@@ -49,10 +55,13 @@
       studii: $("studii").value || null,
       judet: $("judet").value || null,
       mod_lucru: [...f.querySelectorAll('[name="mod_lucru"]:checked')].map(c => c.value),
+      localitate: $("localitate").value || null,
+      distanta_max: Number($("distanta_max").value) || 50,
+      norma: $("norma").value, tip_contract: $("tip_contract").value,
       salariu_min: Number($("salariu_min").value) || null,
       relocare: f.relocare.checked
     });
-    location.href = "index.html";
+    location.href = "recomandari.html";
   };
 
   arata();

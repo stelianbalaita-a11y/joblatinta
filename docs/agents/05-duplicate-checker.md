@@ -51,3 +51,9 @@ Celelalte surse apar pe pagina anunțului ca „Publicat și pe: …”, cu link
 - [ ] Rularea de două ori pe aceleași date nu creează grupuri noi.
 - [ ] Anunțurile aceluiași angajator în orașe diferite nu sunt unite.
 - [ ] Niciun anunț nu e șters.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/duplicates.py`
+- Duplicat sigur ≥ 0,80, posibil ≥ 0,65; compară angajator+titlu+oraș+text; alt oraș ≠ duplicat; alege principalul după prioritatea sursei, apoi vechime; nu șterge.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

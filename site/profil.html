@@ -13,6 +13,7 @@
       <a class="logo" href="index.html">JobLa<span>Țintă</span></a>
       <nav class="meniu" aria-label="Meniu principal">
         <a href="index.html">Explorează</a>
+        <a href="recomandari.html">Recomandări</a>
         <a href="profil.html" aria-current="page">Profilul meu</a>
         <a href="despre.html">Despre</a>
       </nav>
@@ -72,6 +73,25 @@
           <select id="judet" name="judet"><option value="">Oricare</option></select>
         </div>
         <div class="camp">
+          <label for="localitate">Localitatea ta (pentru distanță)</label>
+          <select id="localitate" name="localitate"><option value="">Nu precizez</option></select>
+        </div>
+        <div class="camp">
+          <label for="distanta_max">Distanța maximă acceptată până la locul de muncă</label>
+          <select id="distanta_max" name="distanta_max">
+            <option value="25">25 km</option><option value="50" selected>50 km</option>
+            <option value="100">100 km</option><option value="300">300 km</option>
+          </select>
+        </div>
+        <div class="camp">
+          <label for="norma">Normă</label>
+          <select id="norma" name="norma"><option value="oricare">Oricare</option><option value="full_time">Full-time</option><option value="part_time">Part-time</option></select>
+        </div>
+        <div class="camp">
+          <label for="tip_contract">Tip de contract</label>
+          <select id="tip_contract" name="tip_contract"><option value="oricare">Oricare</option><option value="cim_nedeterminat">Perioadă nedeterminată</option><option value="cim_determinat">Perioadă determinată</option><option value="pfa_colaborare">PFA / colaborare</option></select>
+        </div>
+        <div class="camp">
           <span class="eticheta-grup" style="font-weight:600;font-size:.92rem">Mod de lucru acceptat</span>
           <div class="optiuni">
             <label><input type="checkbox" name="mod_lucru" value="remote" checked> Remote</label>
@@ -99,7 +119,7 @@
     </form>
   </main>
 
-  <script src="js/date-demo.js"></script>
+  <script src="data/joburi.js"></script>
   <script src="js/comun.js"></script>
   <script src="js/profil.js"></script>
 </body>

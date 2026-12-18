@@ -108,7 +108,10 @@ def main():
         # ---- A: JSON
         items=[]; st={"sursa":200,"urls":{},"indicatori":{}}
         for x in A:
-            y = {**x, **x["ov"].get(zi,{})}
+            y = {**x}
+            for zo in sorted(x["ov"]):  # o modificare rămâne în vigoare și în zilele următoare
+                if zo <= zi:
+                    y.update(x["ov"][zo])
             if zi in x["zile"]:
                 items.append({"id":y["k"],"titlu":y["titlu"],"angajator":y["firma"],"cui":y["cui"],"locatie":y["loc"],"salariu":y["sal"],"descriere":y["desc"],
                               "cerinte":y["cer"],"beneficii":y["ben"],"tip_contract":y["contract"],"norma":y["norma"],"mod_lucru":y["mod"],

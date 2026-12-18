@@ -65,3 +65,9 @@ Anunțul structurat plus `meta_campuri`:
 - [ ] Niciun câmp `extras` fără `fragment`.
 - [ ] Pe setul de test, 0 valori numerice care nu apar în textul sursă.
 - [ ] Datele de contact personale nedestinate aplicării nu apar în ieșire.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/extractor.py`
+- Câmpuri canonice cu provenință (`meta_campuri`); experiență, studii, competențe; contact doar din câmp explicit; HTML sanitizat.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

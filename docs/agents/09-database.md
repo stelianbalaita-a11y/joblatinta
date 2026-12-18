@@ -43,3 +43,9 @@ Punctul unic de scriere pentru `anunturi`, `angajatori`, `istoric_anunt`, `grupu
 - [ ] Aceeași sarcină rulată de 2 ori lasă baza identică.
 - [ ] Orice valoare afișată pe site are istoricul complet consultabil în admin.
 - [ ] Corecțiile adminului nu dispar după rularea următoare.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/database.py`
+- Singurul scriitor. Upsert idempotent, istoric append-only, decizii admin, retenție care doar marchează. Date în `data/db/`.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

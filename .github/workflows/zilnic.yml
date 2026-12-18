@@ -1,0 +1,28 @@
+name: Rulare agenți (manual)
+
+# Pornit DOAR manual. Programarea zilnică (cron 03:00 UTC) este dezactivată intenționat în versiunea de test:
+# sursele sunt simulate, iar sursele reale cer acorduri documentate (docs/shared/SURSE.md).
+on:
+  workflow_dispatch:
+    inputs:
+      ziua:
+        description: "Ziua de rulat (1-4 în demonstrație)"
+        default: "1"
+
+permissions:
+  contents: read
+
+jobs:
+  rulare:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: python3 -W ignore -m unittest discover -s tests
+      - run: python3 -m agents.run --reset --toate
+      - uses: actions/upload-artifact@v4
+        with:
+          name: rapoarte
+          path: data/rapoarte

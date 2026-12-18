@@ -56,3 +56,9 @@ Anunțul complet procesat (după EXTRACTOR, CLASSIFIER, GEOLOCATION, SALARY ANAL
 - [ ] Niciun anunț `respins` nu apare pe site.
 - [ ] Orice anunț `suspect` sau `neverificat` vizibil pe site are eticheta corespunzătoare.
 - [ ] Fiecare decizie are motivele salvate.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/validator.py, config/validare.json`
+- Reguli de respingere (fraudă, discriminare, taxe) și „suspect” (salariu nerealist, descriere scurtă, fără categorie, fără link valid); `expirat_la_sosire`.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

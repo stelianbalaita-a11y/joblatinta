@@ -114,3 +114,9 @@ Raportul se vede în panoul de administrare și, opțional, se trimite pe email.
 - [ ] Fiecare rulare are raport, inclusiv cele eșuate.
 - [ ] Nicio înregistrare din `anunturi` nu are `url_original` null.
 - [ ] Rulează și sâmbăta, și duminica.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/manager.py, agents/run.py`
+- Orchestrează rularea (vezi docs/FLUXURI.md §1). Lock `data/.lock`; fiecare sursă și fiecare anunț sunt izolate cu try/except; raport JSON+MD; `--reset/--toate/--ziua/--forteaza`. Nu scrie date direct.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

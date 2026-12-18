@@ -61,3 +61,9 @@ Primește criteriile utilizatorului și returnează o listă ordonată de anunț
 - [ ] Nicio explicație nu menționează o valoare absentă din anunț.
 - [ ] Anunțurile expirate, respinse sau suspecte nu apar în recomandări.
 - [ ] Rezultatele vin în < 1 s pentru o bază de 100.000 de anunțuri active (țintă de confirmat).
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `site/js/comun.js (potrivire), site/js/recomandari.js`
+- Scorul rulează în browser, determinist, cu explicații; ponderi și reguli în docs/FLUXURI.md §5; testat în `tests/test_recomandare.js`.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

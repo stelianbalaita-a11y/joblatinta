@@ -4,7 +4,7 @@ Platformă web de recrutare și căutare a locurilor de muncă din România (toa
 
 Anunțurile sunt colectate automat din surse autorizate, apoi validate, clasificate și deduplicate. Baza de date se actualizează zilnic, inclusiv în weekend. Fiecare anunț publicat păstrează linkul către sursa originală.
 
-> **Stadiu:** specificație + MVP static în `site/` (vezi [`docs/MVP.md`](docs/MVP.md)). Agenții nu sunt încă implementați. Deciziile luate sunt în [`docs/DECIZII.md`](docs/DECIZII.md), cele deschise în [`INTREBARI.md`](INTREBARI.md).
+> **Stadiu:** platformă funcțională **în simulare**: sistem multi-agent implementat în `agents/` (Python, fără dependențe), site static în `site/`, panou de administrare local în `admin/`, teste în `tests/`. Sursele sunt FICTIVE; sursele reale cer acorduri documentate (R7). Arhitectura: [`docs/ARHITECTURA.md`](docs/ARHITECTURA.md), fluxuri: [`docs/FLUXURI.md`](docs/FLUXURI.md), securitate: [`docs/SECURITATE.md`](docs/SECURITATE.md), operare: [`docs/OPERARE.md`](docs/OPERARE.md). Deciziile luate sunt în [`docs/DECIZII.md`](docs/DECIZII.md), cele deschise în [`INTREBARI.md`](INTREBARI.md).
 
 ## Structura documentației
 
@@ -31,9 +31,18 @@ docs/
 │   ├── TAXONOMIE.md
 │   ├── SALARII.md
 │   └── SURSE.md
+├── ARHITECTURA.md  FLUXURI.md  SECURITATE.md  OPERARE.md
 ├── ADMIN.md                        # panoul de administrare
 └── MVP.md                          # versiunea minimă a site-ului
 ```
+
+## Pornire rapidă
+
+```bash
+python3 -m agents.run --reset --toate                    # rulează 4 zile simulate
+python3 -W ignore -m unittest discover -s tests && node tests/test_recomandare.js
+```
+Apoi deschide `site/index.html` (public) sau `admin/index.html` (local, nepublic).
 
 ## Fluxul unei rulări zilnice
 

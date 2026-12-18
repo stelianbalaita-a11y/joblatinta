@@ -13,6 +13,7 @@
       <a class="logo" href="index.html">JobLa<span>Țintă</span></a>
       <nav class="meniu" aria-label="Meniu principal">
         <a href="index.html">Explorează</a>
+        <a href="recomandari.html">Recomandări</a>
         <a href="profil.html">Profilul meu</a>
         <a href="despre.html" aria-current="page">Despre</a>
       </nav>
@@ -30,6 +31,12 @@
       <li>Salariul apare exact ca în anunț. Nu transformăm brutul în net fără să marcăm estimarea.</li>
       <li>Nu inventăm informații: ce lipsește din anunț apare ca „Nespecificat”.</li>
     </ul>
+
+    <h2>Cum funcționează</h2>
+    <p>Un sistem de agenți automați, coordonat de un agent principal, colectează anunțuri doar din surse cu permisiune documentată, extrage și clasifică informațiile, verifică autenticitatea și disponibilitatea, leagă duplicatele și analizează salariile. Doar ce trece verificările ajunge pe site; ce nu poate fi verificat nu apare. Detalii tehnice: <code>docs/ARHITECTURA.md</code> din repository.</p>
+
+    <h2 id="recomandari">Cum se calculează recomandările</h2>
+    <p>Scorul combină competențele, locația (distanța în linie dreaptă, estimată din localități), salariul net, experiența, funcția, norma/contractul și studiile. Fiecare scor vine cu explicații. Dacă nu ai completat un criteriu sau anunțul nu îl conține, acel criteriu nu influențează scorul. Salariile estimate de platformă (din brut sau pe oră) sunt marcate și au pondere redusă.</p>
 
     <h2 id="confidentialitate">Confidențialitate, pe scurt</h2>
     <ul>

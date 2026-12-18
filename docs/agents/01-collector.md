@@ -70,3 +70,9 @@ O sursă nouă înseamnă un adaptor nou plus o înregistrare în `surse`, făr�
 - [ ] Rularea repetată pe aceeași sursă nu produce anunțuri brute duplicate (aceeași amprentă = ignorat).
 - [ ] Fiecare anunț brut are `url_original`.
 - [ ] O sursă inactivă nu e contactată deloc.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/collector.py`
+- Adaptori: JSON, XML, HTML+JSON-LD. Refuză sursele cu stare juridică nepermisă (R7). 3 încercări; colectare incrementală pe amprentă; coduri SOURCE_UNREACHABLE / SURSA_NEPERMISA.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

@@ -46,3 +46,9 @@ Pagina principală · Toate locurile de muncă · Categorii și domenii · După
 - [ ] Un anunț marcat expirat dispare din căutare în cel mult 1 h de la sfârșitul rulării.
 - [ ] Nicio pagină de anunț nu e fără link spre sursa originală.
 - [ ] Marcajul JobPosting nu conține salarii estimate.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/website.py, site/, admin/`
+- Exportă doar anunțuri publicabile; pagini: Explorează, Recomandări, Profil, Despre; deep-link `index.html#<id>`; panoul admin local în `admin/`.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

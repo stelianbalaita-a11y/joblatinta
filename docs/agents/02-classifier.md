@@ -48,3 +48,9 @@ Anunțul cu câmpurile extrase de DATA EXTRACTOR (`titlu`, `descriere_*`, `cerin
 - [ ] Orice categorie returnată există și e activă în taxonomie.
 - [ ] Fiecare clasificare are `motiv` și `scor_incredere_clasificare`.
 - [ ] Un set de test etichetat manual (min. 300 anunțuri) atinge precizia țintă (de stabilit, ex. ≥ 90% pe categorie).
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/classifier.py, config/taxonomie.json`
+- Scor pe cuvinte-cheie (titlu ×3), încredere = s1/(s1+s2)·min(1,s1/4); sub prag (0,55) rămâne fără categorie → „suspect”. Diacritice normalizate.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

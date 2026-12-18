@@ -35,3 +35,9 @@ Leagă `angajator_nume_afisat` de o entitate unică din tabelul `angajatori` și
 - [ ] Două firme diferite cu nume asemănător nu sunt unite fără dovadă.
 - [ ] Niciun CUI nu e completat fără sursă.
 - [ ] Anunțurile confidențiale rămân confidențiale.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/company.py`
+- Normalizare nume, îmbinare variante, fără CUI inventat; CUI declarat de sursă rămâne „neconfirmat”.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

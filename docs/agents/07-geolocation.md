@@ -37,3 +37,9 @@ Transformă `locatie_text` (și adresa, dacă există) în `judet_cod`, `localit
 - [ ] Pe setul de test, ≥ X% din anunțuri au cel puțin județul corect.
 - [ ] Nicio localitate ambiguă nu primește automat un județ fără dovadă.
 - [ ] Filtrul pe rază funcționează pe coordonatele salvate (index geospațial).
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/geolocation.py, config/gazetteer.json`
+- Gazetteer cu 28 de localități; omonime (ex. Sânpetru) rămân ambigue; remote fără coordonate; coordonatele sunt aproximative.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

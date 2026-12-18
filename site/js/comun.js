@@ -78,77 +78,98 @@ function comutaSalvat(id) {
 }
 
 // ---------- potrivire ----------
-// Scor 0–100 + explicații generate DOAR din câmpurile prezente în anunț.
-// Nu e evaluare AI. Este o comparație simplă, explicabilă, între profil și anunț.
+// Scor 0–100 + explicații generate DOAR din câmpurile prezente în anunț. Nu e evaluare AI:
+// e o comparație simplă, deterministă și explicabilă între profil și anunț (aceeași intrare, același rezultat).
+const STUDII = ["gimnaziu", "profesionala", "liceu", "postliceala", "superioare", "master"];
+const PONDERI = { competente: 30, locatie: 20, salariu: 20, experienta: 15, functie: 5, contract: 5, studii: 5 };
+
+function distantaKm(a, b) {
+  const R = 6371, r = x => x * Math.PI / 180;
+  const dLat = r(b.lat - a.lat), dLng = r(b.lng - a.lng);
+  const h = Math.sin(dLat / 2) ** 2 + Math.cos(r(a.lat)) * Math.cos(r(b.lat)) * Math.sin(dLng / 2) ** 2;
+  return Math.round(2 * R * Math.asin(Math.sqrt(h)));
+}
+function localitateProfil(p) {
+  if (!p || !p.localitate) return null;
+  return ((window.CONFIG && window.CONFIG.localitati) || []).find(l => l.nume === p.localitate) || null;
+}
+const norm = t => String(t ?? "").normalize("NFD").replace(/[\u0300-\u036f]/g, "").toLowerCase();
+
 function potrivire(job, p) {
   if (!p) return null;
-  const exp = [];
-  let puncte = 0, maxim = 0;
+  const exp = []; let puncte = 0, maxim = 0, semnalContinut = null; // semnalContinut: true dacă titlul/competențele se potrivesc
+  const adauga = (cheie, fractie, ok, text) => { maxim += PONDERI[cheie]; puncte += PONDERI[cheie] * fractie; exp.push({ ok, text }); };
 
-  // competențe (40)
-  if (p.competente && p.competente.length) {
-    maxim += 40;
-    const ale_mele = p.competente.map(c => c.toLowerCase());
-    const comune = job.competente.filter(c => ale_mele.some(m => c.toLowerCase().includes(m) || m.includes(c.toLowerCase())));
-    if (job.competente.length) {
-      puncte += 40 * comune.length / job.competente.length;
-      if (comune.length) exp.push({ ok: true, text: `Ai ${comune.length} din ${job.competente.length} competențe cerute: ${comune.join(", ")}` });
-      else exp.push({ ok: false, text: `Nu ai indicat competențele cerute: ${job.competente.join(", ")}` });
+  if (p.competente && p.competente.length && job.competente.length) {
+    const mele = p.competente.map(norm);
+    const comune = job.competente.filter(c => mele.some(m => norm(c).includes(m) || m.includes(norm(c))));
+    if (comune.length) semnalContinut = true; else if (semnalContinut === null) semnalContinut = false;
+    adauga("competente", comune.length / job.competente.length, comune.length ? true : false,
+      comune.length ? `Ai ${comune.length} din ${job.competente.length} competențe cerute: ${comune.join(", ")}`
+                    : `Nu ai indicat competențele cerute: ${job.competente.join(", ")}`);
+  }
+
+  if (p.mod_lucru && p.mod_lucru.length && job.mod_lucru) {
+    if (!p.mod_lucru.includes(job.mod_lucru)) adauga("locatie", 0, false, `Modul de lucru e „${eticheta("mod_lucru", job.mod_lucru)}”, diferit de ce ai ales`);
+    else if (job.mod_lucru === "remote") adauga("locatie", 1, true, "Remote, cum ai cerut");
+    else {
+      const acasa = localitateProfil(p);
+      if (acasa && job.lat != null) {
+        const d = distantaKm(acasa, job), max = p.distanta_max || 50;
+        if (d <= max) adauga("locatie", 1, true, `${eticheta("mod_lucru", job.mod_lucru)}, la ~${d} km de ${acasa.nume} (maxim ${max} km)`);
+        else if (p.relocare) adauga("locatie", 0.6, null, `La ~${d} km de ${acasa.nume}, peste limita ta, dar accepți relocarea`);
+        else adauga("locatie", 0, false, `La ~${d} km de ${acasa.nume}, peste limita ta de ${max} km`);
+      } else if (!p.judet || p.judet === job.judet || p.relocare) {
+        adauga("locatie", 1, true, `${eticheta("mod_lucru", job.mod_lucru)}, în ${locatie(job)}`);
+      } else adauga("locatie", 0, false, `Este în ${locatie(job)}, iar tu cauți în jud. ${p.judet} fără relocare`);
     }
   }
 
-  // mod de lucru și locație (25)
-  if (p.mod_lucru && p.mod_lucru.length) {
-    maxim += 25;
-    if (p.mod_lucru.includes(job.mod_lucru)) {
-      if (job.mod_lucru === "remote") { puncte += 25; exp.push({ ok: true, text: "Remote, cum ai cerut" }); }
-      else if (!p.judet || p.judet === job.judet || p.relocare) {
-        puncte += 25;
-        exp.push({ ok: true, text: `${eticheta("mod_lucru", job.mod_lucru)}, în ${locatie(job)}` });
-      } else {
-        exp.push({ ok: false, text: `Este în ${locatie(job)}, iar tu cauți în jud. ${p.judet} fără relocare` });
-      }
-    } else {
-      exp.push({ ok: false, text: `Modul de lucru e „${eticheta("mod_lucru", job.mod_lucru)}”, diferit de ce ai ales` });
-    }
-  }
-
-  // salariu (20): doar dacă anunțul e în RON, net, lunar
   if (p.salariu_min) {
-    maxim += 20;
-    const s = job.salariu;
-    if (!s || s.negociabil) {
-      puncte += 10;
-      exp.push({ ok: null, text: s ? "Salariul e negociabil" : "Salariul nu este publicat" });
-    } else if (s.moneda === "RON" && s.perioada === "luna" && s.tip === "net") {
-      const sus = s.max || s.min;
-      if (sus >= p.salariu_min) { puncte += 20; exp.push({ ok: true, text: `Salariul ajunge la ${numar(sus)} lei net, peste minimul tău de ${numar(p.salariu_min)}` }); }
-      else exp.push({ ok: false, text: `Salariul maxim (${numar(sus)} lei net) e sub minimul tău` });
-    } else {
-      puncte += 10;
-      const motiv = s.tip === "brut" ? "e exprimat brut" : s.tip === "necunoscut" ? "nu se știe dacă e net sau brut" : "nu e lunar, în lei";
-      exp.push({ ok: null, text: `Salariul ${motiv}, deci nu îl comparăm direct cu minimul tău net` });
-    }
+    const n = job.salariu_net, s = job.salariu;
+    if (!s || s.negociabil) adauga("salariu", 0.5, null, s ? "Salariul e negociabil" : "Salariul nu este publicat");
+    else if (n) {
+      const sus = n.max || n.min;
+      const f = n.estimat ? 0.75 : 1;
+      if (sus >= p.salariu_min) adauga("salariu", f, n.estimat ? null : true, `Salariul ajunge la ${numar(sus)} lei net${n.estimat ? " (ESTIMAT de platformă, nu declarat de angajator)" : ""}, minimul tău fiind ${numar(p.salariu_min)}`);
+      else adauga("salariu", 0, false, `Salariul maxim (${numar(sus)} lei net${n.estimat ? ", estimat" : ""}) e sub minimul tău`);
+    } else adauga("salariu", 0.5, null, "Salariul nu poate fi comparat cu minimul tău net (nu e lunar în lei sau net/brut nespecificat)");
   }
 
-  // experiență (15)
   if (p.nivel_experienta && job.nivel_experienta) {
-    maxim += 15;
     const dif = NIVELURI.indexOf(job.nivel_experienta) - NIVELURI.indexOf(p.nivel_experienta);
-    if (dif <= 0) { puncte += 15; exp.push({ ok: true, text: `Nivel cerut: ${eticheta("nivel_experienta", job.nivel_experienta)}, potrivit cu experiența ta` }); }
-    else if (dif === 1) { puncte += 7; exp.push({ ok: null, text: `Cere nivel ${eticheta("nivel_experienta", job.nivel_experienta)}, cu un pas peste al tău` }); }
-    else exp.push({ ok: false, text: `Cere nivel ${eticheta("nivel_experienta", job.nivel_experienta)}` });
+    if (dif <= 0) adauga("experienta", 1, true, `Nivel cerut: ${eticheta("nivel_experienta", job.nivel_experienta)}, potrivit cu experiența ta`);
+    else if (dif === 1) adauga("experienta", 0.5, null, `Cere nivel ${eticheta("nivel_experienta", job.nivel_experienta)}, cu un pas peste al tău`);
+    else adauga("experienta", 0, false, `Cere nivel ${eticheta("nivel_experienta", job.nivel_experienta)}`);
+  }
+
+  if (p.functie && p.functie.trim()) {
+    const t = norm(p.functie);
+    const gasit = norm([job.titlu, job.categorie].join(" ")).includes(t) || t.split(/\s+/).some(w => w.length > 3 && norm(job.titlu).includes(w));
+    if (gasit) semnalContinut = true; else if (semnalContinut === null) semnalContinut = false;
+    adauga("functie", gasit ? 1 : 0, gasit ? true : false, gasit ? `Titlul se potrivește cu „${p.functie}”` : `Titlul nu conține „${p.functie}”`);
+  }
+
+  if ((p.norma && p.norma !== "oricare" && job.norma) || (p.tip_contract && p.tip_contract !== "oricare" && job.tip_contract)) {
+    const bune = (!p.norma || p.norma === "oricare" || !job.norma || p.norma === job.norma) &&
+                 (!p.tip_contract || p.tip_contract === "oricare" || !job.tip_contract || p.tip_contract === job.tip_contract);
+    adauga("contract", bune ? 1 : 0, bune, bune ? "Norma și contractul corespund preferințelor" : "Norma sau tipul de contract diferă de preferințele tale");
+  }
+
+  if (p.studii && job.studii) {
+    const ok = STUDII.indexOf(p.studii) >= STUDII.indexOf(job.studii);
+    adauga("studii", ok ? 1 : 0, ok, ok ? "Studiile tale îndeplinesc cerința" : `Anunțul cere studii: ${job.studii}`);
   }
 
   if (!maxim) return null;
-  return { scor: Math.round(100 * puncte / maxim), explicatii: exp };
+  return { continut: semnalContinut, scor: Math.round(100 * puncte / maxim), explicatii: exp, acoperire: Math.round(100 * maxim / Object.values(PONDERI).reduce((a, b) => a + b, 0)) };
 }
 
 function bannerDemo() {
-  if (!(window.JOBURI || []).some(j => j.demo)) return;
+  if (!window.META || !window.META.nota) return;
   const b = document.createElement("div");
   b.className = "banner-demo";
   b.setAttribute("role", "note");
-  b.textContent = "Versiune de test: anunțurile afișate sunt exemple fictive, nu locuri de muncă reale.";
+  b.textContent = "Versiune de test: " + window.META.nota + " Actualizat la " + dataRo(window.META.actualizat) + ".";
   document.body.prepend(b);
 }

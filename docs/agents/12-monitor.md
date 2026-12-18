@@ -55,3 +55,9 @@ Anunțuri fără `data_expirarii_sursa` și fără modificări de peste N zile (
 - [ ] O cădere de o zi a unei surse nu expiră niciun anunț.
 - [ ] Orice expirare are dovada salvată (indicator sau istoricul verificărilor).
 - [ ] Anunțurile reactivate revin corect în căutare.
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/monitor.py`
+- Regula R9 implementată: posibil_indisponibil după 2 eșecuri, expirat după 3 + 48 h, sursă căzută = fără schimbări, reactivare automată; un control pe zi.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.

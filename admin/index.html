@@ -1,0 +1,31 @@
+<!DOCTYPE html>
+<html lang="ro">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'unsafe-inline'; img-src data:; base-uri 'none'; form-action 'none'">
+<meta name="robots" content="noindex, nofollow">
+<title>JobLaȚintă · Administrare (local, nepublic)</title>
+<style>
+ :root{--v:#0f6b4a;--g:#5b6770;--b:#d9e0e4;--a:#b45309;--r:#b42318}
+ body{font:15px/1.5 system-ui,sans-serif;margin:0;color:#1b2a33;background:#f6f8f9}
+ header{background:var(--v);color:#fff;padding:10px 20px;display:flex;gap:16px;align-items:center;flex-wrap:wrap}
+ header b{font-size:1.1rem} nav{display:flex;gap:4px;flex-wrap:wrap} nav button{background:transparent;border:0;color:#d5efe4;padding:6px 12px;border-radius:6px;cursor:pointer;font:inherit}
+ nav button[aria-pressed=true]{background:#fff;color:var(--v);font-weight:600}
+ main{padding:20px;max-width:1200px;margin:auto} h2{margin-top:0}
+ table{border-collapse:collapse;width:100%;background:#fff} th,td{border:1px solid var(--b);padding:6px 8px;text-align:left;vertical-align:top;font-size:.9rem} th{background:#eef2f4}
+ .kpi{display:grid;grid-template-columns:repeat(auto-fit,minmax(170px,1fr));gap:12px;margin-bottom:20px}
+ .kpi div{background:#fff;border:1px solid var(--b);border-radius:8px;padding:12px} .kpi b{display:block;font-size:1.6rem;color:var(--v)}
+ .et{display:inline-block;padding:1px 8px;border-radius:99px;background:#e6f2ec;font-size:.8rem} .et.a{background:#fdf0dc;color:var(--a)} .et.r{background:#fde7e5;color:var(--r)}
+ button.b{background:var(--v);color:#fff;border:0;border-radius:6px;padding:5px 12px;cursor:pointer;font:inherit} button.b.r{background:var(--r)} button.b.s{background:#fff;color:var(--v);border:1px solid var(--v)}
+ input,select{font:inherit;padding:5px;border:1px solid var(--b);border-radius:6px} .nota{color:var(--g);font-size:.85rem} pre{background:#fff;border:1px solid var(--b);padding:10px;overflow:auto}
+</style>
+</head>
+<body>
+<header><b>JobLaȚintă · Administrare</b><span class="nota" style="color:#d5efe4">Local și nepublic. Nu pune acest folder pe site-ul public.</span>
+<nav id="meniu" role="tablist"></nav></header>
+<main id="continut"><p>Se încarcă… dacă rămâne gol, rulează întâi <code>python3 -m agents.run --reset --toate</code> din rădăcina proiectului.</p></main>
+<script src="data.js"></script>
+<script src="admin.js"></script>
+</body>
+</html>

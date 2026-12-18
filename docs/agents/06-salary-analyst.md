@@ -56,3 +56,9 @@ Exemplu de salariu estimat din brut:
 - [ ] Niciun anunț cu `tip_salariu = brut` nu are câmpuri net fără `salariu_estimare`.
 - [ ] Niciun anunț `necunoscut` nu e convertit.
 - [ ] Setul de test cu formate variate (min. 200 de exemple) e interpretat corect în proporție țintă (ex. ≥ 98%).
+
+
+## Implementare (versiunea curentă)
+- **Modul:** `agents/salary.py, config/reguli_fiscale.json, config/benzi_salariale.json`
+- Net/brut doar dacă e explicit; estimările au `salariu_estimare` (metodă, ipoteze, versiune reguli ILUSTRATIV-v0); intervalul apare în toate benzile atinse; ore→lună la 168 h.
+- Rulează în simulare (surse fictive). Arhitectura: `docs/ARHITECTURA.md`; fluxuri: `docs/FLUXURI.md`.
