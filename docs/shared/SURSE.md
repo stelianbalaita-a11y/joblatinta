@@ -29,10 +29,10 @@ description: Registrul surselor de colectare ale JobLaȚintă, cu statutul jurid
 
 | Sursă | Tip | Stare | De verificat înainte de activare |
 |---|---|---|---|
-| Orange România (pagina de cariere) | angajator | `activ=false`, `stare_juridica=neverificat` | `robots.txt`, termenii site-ului, existența marcajului `schema.org/JobPosting` sau a unui feed; dacă anunțurile sunt pe o platformă ATS externă, termenii acelei platforme |
-| Vodafone România (pagina de cariere) | angajator | `activ=false`, `stare_juridica=neverificat` | La fel |
+| Orange România | angajator | `activ=false`, `stare_juridica=neverificat` | Anunțurile par să fie pe `jobs.orange.ro` (link găsit pe `www.orange.ro/jobs/`). Nu am citit încă acel site: `robots.txt`, termeni, marcaj `JobPosting`. `www.orange.ro/robots.txt` nu blochează `/jobs/`. `careers.orange.com` (grup) a dat eroare 502 |
+| Vodafone (`jobs.vodafone.com`) | angajator | `activ=false`, `stare_juridica=neverificat` | **Tehnic promițător.** Verificat pe 2026-12-18: `robots.txt` permite `/careers`; există `sitemap.xml` cu ~1.100 de URL-uri (toată lumea, ~55 cu „romania” în adresă); o pagină de job din România conține marcaj `schema.org/JobPosting` (titlu, dată, descriere, tip angajare, locație, `validThrough`), limba descrierii poate fi engleza. **Termenii de utilizare nu au fost citiți** și nu am verificat dacă ei permit reutilizarea. |
 
-Nu am confirmat adresele exacte ale paginilor de cariere și nici ce platformă folosesc. Se stabilesc după prima citire a site-urilor.
+Constatările de mai sus sunt tehnice. Nicio sursă nu se activează până nu sunt citiți și acceptați termenii de utilizare.
 
 ## Formate de feed utile
 - Feed XML/JSON de joburi, cel mai simplu pentru parteneriate.
