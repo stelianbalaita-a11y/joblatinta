@@ -108,3 +108,21 @@ Răspunde direct sub fiecare întrebare (sau doar cu numărul și răspunsul). C
 75. ⭐ Cum vrei să folosești fișierele `.md`: ca **specificație** pentru programatori, ca **prompturi** pentru agenți LLM (ex. Claude Agent SDK) sau ca **subagenți Claude Code** (în `.claude/agents/`)? Le pot adapta pentru fiecare variantă.
 76. MANAGER-ul trebuie să fie el însuși un agent AI care decide, sau un orchestrator clasic (cod determinist), cu AI doar în subagenții care interpretează text (EXTRACTOR, CLASSIFIER)? **Recomand varianta a doua**: e mai ieftină, mai previzibilă și mai ușor de depanat.
 77. Vrei ca fișierele să rămână în română sau și în engleză (pentru eventuali colaboratori)?
+
+1. Proiect personal și de portofoliu, cu potențial de dezvoltare într-o afacere comercială.
+2. Buget inițial 0 €.
+3. Dezvoltare individuală, asistată de Claude și GitHub.
+9. Da. Nu colectăm automat de pe eJobs, BestJobs, LinkedIn, Hipo și OLX fără verificarea termenilor sau acordul surselor.
+10. Da. Angajatorii trebuie să poată publica direct anunțuri pe JobLaȚintă, printr-un sistem de conturi și verificare.
+18. Anunțurile neverificate nu apar în lista principală până la verificare.
+19. Verificare automată pentru toate anunțurile, cu moderare manuală pentru cele suspecte sau semnalate.
+27. Munca la distanță și munca necalificată vor fi atribute și filtre, nu categorii separate.
+32. Anunțurile cu interval salarial vor apărea în toate benzile salariale intersectate de acel interval.
+33. În prima etapă afișăm doar salariile comunicate explicit în anunț. Estimările net din brut pot fi introduse ulterior, marcate clar și validate fiscal.
+43. Căutarea și consultarea anunțurilor vor funcționa fără cont. Conturile vor fi introduse ulterior pentru funcții suplimentare.
+54. Accept propunerea tehnică:
+55. Abordare hibridă: reguli deterministe pentru operațiunile standard și LLM (Claude) pentru extragerea informațiilor, clasificarea și interpretarea descrierilor.
+62. În etapa inițială proiectul este personal.
+75. Fișierele .md vor servi atât ca specificații tehnice pentru dezvoltare, cât și ca instrucțiuni și prompturi pentru agenții AI. Structura trebuie să fie compatibilă cu Claude Code și să permită utilizarea subagenților specializați.
+76. MANAGER-ul va fi un orchestrator clasic, bazat pe cod determinist, care coordonează agenții specializați. AI va fi utilizat în subagenții care au nevoie să interpreteze texte, precum EXTRACTOR și CLASSIFIER.
+77. Fișierele vor fi redactate în limba română, păstrând termenii tehnici în engleză acolo unde sunt consacrați și mai ușor de înțeles.
