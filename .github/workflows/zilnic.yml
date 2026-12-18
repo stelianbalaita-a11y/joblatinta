@@ -1,10 +1,10 @@
-name: Rulare agenți (zilnic, pe date simulate)
+name: Rulare agenți (manual)
 
-# Rulează zilnic la 03:00 UTC (și manual). ATENȚIE: sursele sunt simulate, deci rularea repetă demonstrația și doar
-# încarcă rapoartele ca artefact; NU modifică site-ul. Sursele reale cer acorduri documentate (docs/shared/SURSE.md).
+# Pornit DOAR manual. Programarea zilnică (cron 03:00 UTC) este oprită intenționat: sursele sunt simulate, iar sursele
+# reale cer acorduri documentate (docs/shared/SURSE.md). Pentru a o reactiva, adaugă sub `on:`:
+#   schedule:
+#     - cron: "0 3 * * *"
 on:
-  schedule:
-    - cron: "0 3 * * *"
   workflow_dispatch:
     inputs:
       ziua:
