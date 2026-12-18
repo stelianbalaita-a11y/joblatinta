@@ -25,6 +25,15 @@ description: Registrul surselor de colectare ale JobLaȚintă, cu statutul jurid
 | **Agenții de recrutare** | Pot oferi feed direct (XML/JSON) prin parteneriat. | Parteneriate |
 | **Publicare directă** | Angajatorii își publică singuri anunțurile pe JobLaȚintă. Este cea mai sigură sursă juridic. | Decizie de produs (vezi `INTREBARI.md`) |
 
+## Surse alese pentru început (2026-12-18)
+
+| Sursă | Tip | Stare | De verificat înainte de activare |
+|---|---|---|---|
+| Orange România (pagina de cariere) | angajator | `activ=false`, `stare_juridica=neverificat` | `robots.txt`, termenii site-ului, existența marcajului `schema.org/JobPosting` sau a unui feed; dacă anunțurile sunt pe o platformă ATS externă, termenii acelei platforme |
+| Vodafone România (pagina de cariere) | angajator | `activ=false`, `stare_juridica=neverificat` | La fel |
+
+Nu am confirmat adresele exacte ale paginilor de cariere și nici ce platformă folosesc. Se stabilesc după prima citire a site-urilor.
+
 ## Formate de feed utile
 - Feed XML/JSON de joburi, cel mai simplu pentru parteneriate.
 - Marcaj `schema.org/JobPosting` pe paginile angajatorilor. Extragerea lui e mult mai robustă decât parsarea HTML-ului.
