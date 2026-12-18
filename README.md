@@ -31,7 +31,7 @@ docs/
 │   ├── TAXONOMIE.md
 │   ├── SALARII.md
 │   └── SURSE.md
-├── ARHITECTURA.md  FLUXURI.md  SECURITATE.md  OPERARE.md
+├── ARHITECTURA.md  FLUXURI.md  SECURITATE.md  OPERARE.md  AI-ACT.md
 ├── ADMIN.md                        # panoul de administrare
 └── MVP.md                          # versiunea minimă a site-ului
 ```
