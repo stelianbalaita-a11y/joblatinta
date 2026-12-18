@@ -1,0 +1,859 @@
+{
+ "meta": {
+  "actualizat": "2026-12-21",
+  "numar_anunturi": 16,
+  "nota": "Date fictive de demonstrație (proiect de examen)."
+ },
+ "joburi": [
+  {
+   "id": "34ca3f12-57b9-5e9b-ba0b-65682fd49a22",
+   "titlu": "DevOps Engineer",
+   "angajator": "Gamma Software SRL",
+   "angajator_id": "3896a383-6d2d-585a-a265-30a76f5fcfc8",
+   "categorie_id": "it",
+   "categorie": "IT și telecomunicații",
+   "judet": "Cluj",
+   "localitate": "Cluj-Napoca",
+   "lat": 46.77,
+   "lng": 23.59,
+   "tara": "RO",
+   "mod_lucru": "hibrid",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "mid",
+   "experienta_ani": 4,
+   "studii": null,
+   "competente": [
+    "Docker",
+    "Linux",
+    "Limba engleză",
+    "DevOps"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei administra infrastructura cloud și pipeline-urile de livrare ale echipelor de produs.",
+   "cerinte": "Minim 4 ani experiență DevOps. Linux, Docker. Limba engleză.",
+   "beneficii": "Zile de concediu în plus",
+   "salariu": {
+    "min": 10000.0,
+    "max": 12000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 10000,
+    "max": 12000,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "peste_10000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a13",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-20",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "22e49135-2f53-5c9d-8922-4b4ecb051930",
+   "titlu": "Recepționer clinică",
+   "angajator": "Delta Clinic SRL",
+   "angajator_id": "e1329a7f-6329-544e-9126-46202ece3d4b",
+   "categorie_id": "admin",
+   "categorie": "Administrație și secretariat",
+   "judet": "Ilfov",
+   "localitate": "Voluntari",
+   "lat": 44.49,
+   "lng": 26.18,
+   "tara": "RO",
+   "mod_lucru": "sediu",
+   "norma": "full_time",
+   "tip_contract": null,
+   "nivel_experienta": "fara_experienta",
+   "experienta_ani": 0,
+   "studii": "liceu",
+   "competente": [
+    "Comunicare"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei primi pacienții, vei face programări și vei gestiona fișele în sistemul clinicii.",
+   "cerinte": "Fără experiență, comunicare bună. Studii liceu.",
+   "beneficii": null,
+   "salariu": {
+    "min": 3500.0,
+    "max": 3500.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 3500,
+    "max": 3500,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "3000_4000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a12",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-19",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "b01050e1-2311-588c-915c-d4475c49ad64",
+   "titlu": "Specialist HR",
+   "angajator": "Zeta Consulting SRL",
+   "angajator_id": "fbb2bab6-4de5-5f0d-b59e-3f4520a8c3c6",
+   "categorie_id": "hr",
+   "categorie": "Resurse umane și salarizare",
+   "judet": "Brașov",
+   "localitate": "Brașov",
+   "lat": 45.65,
+   "lng": 25.6,
+   "tara": "RO",
+   "mod_lucru": null,
+   "norma": null,
+   "tip_contract": null,
+   "nivel_experienta": "mid",
+   "experienta_ani": 3,
+   "studii": "superioare",
+   "competente": [],
+   "responsabilitati": "Recrutezi, organizezi interviuri și ții evidența dosarelor de personal pentru echipa din Brașov.",
+   "cerinte": "Minim 3 ani experiență în HR. Studii superioare.",
+   "beneficii": null,
+   "salariu": {
+    "min": 6000.0,
+    "max": 8000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 6000,
+    "max": 8000,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "6000_8000",
+    "8000_10000"
+   ],
+   "sursa": "Agenție de recrutare (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_agentie_b/b6",
+   "si_pe": [],
+   "prin_agentie": true,
+   "data_publicarii": "2026-12-19",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "74cea10a-bd46-58cc-b356-ac314631e782",
+   "titlu": "Avocat junior",
+   "angajator": "Zeta Consulting SRL",
+   "angajator_id": "fbb2bab6-4de5-5f0d-b59e-3f4520a8c3c6",
+   "categorie_id": "juridic",
+   "categorie": "Juridic",
+   "judet": "Bihor",
+   "localitate": "Oradea",
+   "lat": 47.05,
+   "lng": 21.93,
+   "tara": "RO",
+   "mod_lucru": null,
+   "norma": "full_time",
+   "tip_contract": null,
+   "nivel_experienta": "junior",
+   "experienta_ani": 0,
+   "studii": "superioare",
+   "competente": [],
+   "responsabilitati": "Consiliezi clienții și pregătești dosare pentru instanță, alături de avocați seniori. Salariu net: 5.000 lei. Licența în drept este obligatorie, fără experiență.",
+   "cerinte": null,
+   "beneficii": null,
+   "salariu": {
+    "min": 5000.0,
+    "max": 5000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 5000,
+    "max": 5000,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "5000_6000"
+   ],
+   "sursa": "Portal de cariere (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_cariere_c/c3",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-17",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "7ac7c6b1-bcd6-5ec0-b270-82b8933e8901",
+   "titlu": "Contabil",
+   "angajator": "Beta Logistic SA",
+   "angajator_id": "f9d0deae-d019-5a31-9cdd-01ffc00aaa66",
+   "categorie_id": "finante",
+   "categorie": "Contabilitate și finanțe",
+   "judet": "Timiș",
+   "localitate": "Timișoara",
+   "lat": 45.75,
+   "lng": 21.23,
+   "tara": "RO",
+   "mod_lucru": "hibrid",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "mid",
+   "experienta_ani": 3,
+   "studii": "superioare",
+   "competente": [
+    "Excel"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei ține contabilitatea în partidă dublă, vei întocmi balanțele lunare și declarațiile fiscale pentru clienții firmei.",
+   "cerinte": "Minim 3 ani experiență în contabilitate. Cunoștințe de Excel și de programe de contabilitate. Studii superioare economice.",
+   "beneficii": "Tichete de masă; Program flexibil",
+   "salariu": {
+    "min": 5500.0,
+    "max": 7000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 5500,
+    "max": 7000,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "5000_6000",
+    "6000_8000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a15",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-16",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "ab37f64d-ae56-5cd6-a3c5-d2bf7de1295d",
+   "titlu": "Asistent contabil",
+   "angajator": "Zeta Consulting SRL",
+   "angajator_id": "fbb2bab6-4de5-5f0d-b59e-3f4520a8c3c6",
+   "categorie_id": "finante",
+   "categorie": "Contabilitate și finanțe",
+   "judet": "Brașov",
+   "localitate": "Brașov",
+   "lat": 45.65,
+   "lng": 25.6,
+   "tara": "RO",
+   "mod_lucru": "sediu",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "junior",
+   "experienta_ani": 1,
+   "studii": "liceu",
+   "competente": [
+    "Excel"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei introduce documente contabile, vei reconcilia conturile și vei sprijini echipa de contabilitate la închiderea lunii.",
+   "cerinte": "Minim 1 an experiență în contabilitate. Excel. Studii liceu sau superioare.",
+   "beneficii": "Tichete de masă",
+   "salariu": {
+    "min": 4000.0,
+    "max": 4800.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 4000,
+    "max": 4800,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "4000_5000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a16",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-16",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "caddacf0-cf4d-5324-8021-38fc5a565a2f",
+   "titlu": "Project Manager IT",
+   "angajator": "Zeta Consulting SRL",
+   "angajator_id": "fbb2bab6-4de5-5f0d-b59e-3f4520a8c3c6",
+   "categorie_id": "it",
+   "categorie": "IT și telecomunicații",
+   "judet": null,
+   "localitate": "București",
+   "lat": null,
+   "lng": null,
+   "tara": "RO",
+   "mod_lucru": null,
+   "norma": null,
+   "tip_contract": null,
+   "nivel_experienta": "senior",
+   "experienta_ani": 5,
+   "studii": "superioare",
+   "competente": [
+    "Limba engleză"
+   ],
+   "responsabilitati": "Coordonezi proiecte software pentru clienți din Europa, ții legătura cu echipele tehnice și cu clientul.",
+   "cerinte": "Minim 5 ani experiență în IT, limba engleză, studii superioare.",
+   "beneficii": null,
+   "salariu": {
+    "min": 3000.0,
+    "max": 4000.0,
+    "moneda": "EUR",
+    "perioada": "luna",
+    "tip": "brut",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 9214,
+    "max": 12285,
+    "estimat": true,
+    "estimare": {
+     "metoda": [
+      "brut_la_net",
+      "curs_EUR_RON"
+     ],
+     "ipoteze": [
+      "normă întreagă",
+      "fără persoane în întreținere",
+      "fără deducere personală",
+      "fără scutiri sectoriale",
+      "reguli fiscale ilustrative, neconfirmate",
+      "curs EUR/RON = 5.25 (ilustrativ (de actualizat din BNR))"
+     ],
+     "versiune_reguli_fiscale": "ILUSTRATIV-v0",
+     "status_reguli": "NEVERIFICAT de un contabil. Valorile sunt ilustrative și trebuie confirmate din legislația în vigoare înainte de orice utilizare reală. Nu include excepții sectoriale, deduceri personale sau plafoane."
+    }
+   },
+   "benzi": [
+    "8000_10000",
+    "peste_10000"
+   ],
+   "sursa": "Agenție de recrutare (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_agentie_b/b3",
+   "si_pe": [],
+   "prin_agentie": true,
+   "data_publicarii": "2026-12-16",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "6321b198-eb0c-5303-a299-8fd5df23bef4",
+   "titlu": "Casier magazin",
+   "angajator": "Alfa Retail SRL",
+   "angajator_id": "295e0baf-bcdb-5df7-a279-fff8b931cbd1",
+   "categorie_id": "vanzari",
+   "categorie": "Vânzări și comerț",
+   "judet": "Cluj",
+   "localitate": "Cluj-Napoca",
+   "lat": 46.77,
+   "lng": 23.59,
+   "tara": "RO",
+   "mod_lucru": null,
+   "norma": null,
+   "tip_contract": null,
+   "nivel_experienta": "fara_experienta",
+   "experienta_ani": 0,
+   "studii": null,
+   "competente": [],
+   "responsabilitati": "Lucrezi la casă într-un magazin alimentar, primești clienții și ții evidența încasărilor, cu program în ture.",
+   "cerinte": "Fără experiență, învățăm noi.",
+   "beneficii": null,
+   "salariu": null,
+   "salariu_net": null,
+   "benzi": [
+    "nepublicat"
+   ],
+   "sursa": "Agenție de recrutare (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_agentie_b/b4",
+   "si_pe": [],
+   "prin_agentie": true,
+   "data_publicarii": "2026-12-16",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "7dbf5593-50fc-5c2b-b9d2-9905bf972c42",
+   "titlu": "Curier",
+   "angajator": "Beta Logistic SA",
+   "angajator_id": "f9d0deae-d019-5a31-9cdd-01ffc00aaa66",
+   "categorie_id": "logistica",
+   "categorie": "Logistică și transport",
+   "judet": null,
+   "localitate": "București",
+   "lat": null,
+   "lng": null,
+   "tara": "RO",
+   "mod_lucru": null,
+   "norma": null,
+   "tip_contract": null,
+   "nivel_experienta": "fara_experienta",
+   "experienta_ani": 0,
+   "studii": null,
+   "competente": [
+    "Permis categoria B"
+   ],
+   "responsabilitati": "Livrezi colete în București cu scuterul companiei, program flexibil și plată pe oră, echipament oferit.",
+   "cerinte": "Fără experiență. Permis categoria B.",
+   "beneficii": null,
+   "salariu": {
+    "min": 28.0,
+    "max": 28.0,
+    "moneda": "RON",
+    "perioada": "ora",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 4704,
+    "max": 4704,
+    "estimat": true,
+    "estimare": {
+     "metoda": [
+      "ora_la_luna"
+     ],
+     "ipoteze": [
+      "168 ore pe lună"
+     ],
+     "versiune_reguli_fiscale": "ILUSTRATIV-v0",
+     "status_reguli": "NEVERIFICAT de un contabil. Valorile sunt ilustrative și trebuie confirmate din legislația în vigoare înainte de orice utilizare reală. Nu include excepții sectoriale, deduceri personale sau plafoane."
+    }
+   },
+   "benzi": [
+    "4000_5000"
+   ],
+   "sursa": "Agenție de recrutare (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_agentie_b/b5",
+   "si_pe": [],
+   "prin_agentie": true,
+   "data_publicarii": "2026-12-16",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "ca0c856f-c77e-55a2-b5b6-c428db94e3e8",
+   "titlu": "Programator Python",
+   "angajator": "Gamma Software SRL",
+   "angajator_id": "3896a383-6d2d-585a-a265-30a76f5fcfc8",
+   "categorie_id": "it",
+   "categorie": "IT și telecomunicații",
+   "judet": "Cluj",
+   "localitate": "Cluj-Napoca",
+   "lat": 46.77,
+   "lng": 23.59,
+   "tara": "RO",
+   "mod_lucru": "hibrid",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "mid",
+   "experienta_ani": 3,
+   "studii": "superioare",
+   "competente": [
+    "Python",
+    "SQL",
+    "Git"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei dezvolta servicii web și vei scrie teste automate pentru produsele companiei.",
+   "cerinte": "Minim 3 ani experiență cu Python. Cunoștințe de SQL și Git. Studii superioare.",
+   "beneficii": "Asigurare medicală privată; Tichete de masă",
+   "salariu": {
+    "min": 9000.0,
+    "max": 11000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 9000,
+    "max": 11000,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "8000_10000",
+    "peste_10000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a1",
+   "si_pe": [
+    {
+     "sursa": "Agenție de recrutare (exemplu)",
+     "url": "https://exemplu.invalid/ex_agentie_b/b1"
+    },
+    {
+     "sursa": "Portal de cariere (exemplu)",
+     "url": "https://exemplu.invalid/ex_cariere_c/c2"
+    }
+   ],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-15",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "b65fe73a-fd27-5369-81e2-f4434bfb0bb6",
+   "titlu": "Șofer categoria C+E",
+   "angajator": "Beta Logistic SA",
+   "angajator_id": "f9d0deae-d019-5a31-9cdd-01ffc00aaa66",
+   "categorie_id": "logistica",
+   "categorie": "Logistică și transport",
+   "judet": "Timiș",
+   "localitate": "Timișoara",
+   "lat": 45.75,
+   "lng": 21.23,
+   "tara": "RO",
+   "mod_lucru": "sediu",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "mid",
+   "experienta_ani": 2,
+   "studii": "liceu",
+   "competente": [
+    "Permis C+E",
+    "Atestat transport marfă"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Transport intern și național de marfă, cu camioane noi, plecări din depozitul din Timișoara.",
+   "cerinte": "Permis C+E, atestat transport marfă, minim 2 ani experiență. Studii liceu.",
+   "beneficii": "Diurnă; Telefon de serviciu",
+   "salariu": {
+    "min": 5000.0,
+    "max": 6000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 5000,
+    "max": 6000,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "5000_6000",
+    "6000_8000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a2",
+   "si_pe": [
+    {
+     "sursa": "Agenție de recrutare (exemplu)",
+     "url": "https://exemplu.invalid/ex_agentie_b/b2"
+    }
+   ],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-15",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "2ddbd3e0-c524-5e59-9e51-e60a634c0ab8",
+   "titlu": "Asistent medical",
+   "angajator": "Delta Clinic SRL",
+   "angajator_id": "e1329a7f-6329-544e-9126-46202ece3d4b",
+   "categorie_id": "medical",
+   "categorie": "Medicină și sănătate",
+   "judet": "Ilfov",
+   "localitate": "Voluntari",
+   "lat": 44.49,
+   "lng": 26.18,
+   "tara": "RO",
+   "mod_lucru": "sediu",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "junior",
+   "experienta_ani": 1,
+   "studii": "postliceala",
+   "competente": [
+    "Aviz liberă practică"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei lucra în cabinetul clinicii, cu pacienți programați, alături de medici cu experiență.",
+   "cerinte": "Școala postliceală sanitară, 1 an experiență. Aviz de liberă practică.",
+   "beneficii": "Abonament medical",
+   "salariu": {
+    "min": null,
+    "max": null,
+    "moneda": null,
+    "perioada": null,
+    "tip": null,
+    "negociabil": true
+   },
+   "salariu_net": null,
+   "benzi": [
+    "negociabil"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a4",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-15",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "9e76ca8e-7fdd-5ed5-a3f3-15edec3196ca",
+   "titlu": "QA Tester",
+   "angajator": "Gamma Software SRL",
+   "angajator_id": "3896a383-6d2d-585a-a265-30a76f5fcfc8",
+   "categorie_id": "it",
+   "categorie": "IT și telecomunicații",
+   "judet": null,
+   "localitate": null,
+   "lat": null,
+   "lng": null,
+   "tara": "RO",
+   "mod_lucru": "remote",
+   "norma": "full_time",
+   "tip_contract": null,
+   "nivel_experienta": "mid",
+   "experienta_ani": 2,
+   "studii": null,
+   "competente": [
+    "SQL",
+    "Limba engleză"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei testa aplicații web și vei raporta defectele în echipă, 100% de acasă.",
+   "cerinte": "Minim 2 ani experiență în testare. SQL. Limba engleză.",
+   "beneficii": "Buget pentru echipament",
+   "salariu": {
+    "min": 6500.0,
+    "max": 6500.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "brut",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 3803,
+    "max": 3803,
+    "estimat": true,
+    "estimare": {
+     "metoda": [
+      "brut_la_net"
+     ],
+     "ipoteze": [
+      "normă întreagă",
+      "fără persoane în întreținere",
+      "fără deducere personală",
+      "fără scutiri sectoriale",
+      "reguli fiscale ilustrative, neconfirmate"
+     ],
+     "versiune_reguli_fiscale": "ILUSTRATIV-v0",
+     "status_reguli": "NEVERIFICAT de un contabil. Valorile sunt ilustrative și trebuie confirmate din legislația în vigoare înainte de orice utilizare reală. Nu include excepții sectoriale, deduceri personale sau plafoane."
+    }
+   },
+   "benzi": [
+    "3000_4000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a5",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-15",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "b161eed7-bda9-5c63-939f-e50292363f0f",
+   "titlu": "Operator call center limba germană",
+   "angajator": "Epsilon Servicii SRL",
+   "angajator_id": "b5a60f1a-d450-5e80-aed1-c3cbfb522041",
+   "categorie_id": "call_center",
+   "categorie": "Call center și relații cu clienții",
+   "judet": null,
+   "localitate": null,
+   "lat": null,
+   "lng": null,
+   "tara": "RO",
+   "mod_lucru": "remote",
+   "norma": "part_time",
+   "tip_contract": null,
+   "nivel_experienta": "junior",
+   "experienta_ani": 1,
+   "studii": null,
+   "competente": [
+    "Limba germană"
+   ],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei prelua apeluri de la clienți din Germania și le vei rezolva solicitările în sistemul intern.",
+   "cerinte": "Limba germană nivel B2, 1 an experiență.",
+   "beneficii": null,
+   "salariu": {
+    "min": 2800.0,
+    "max": 2800.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 2800,
+    "max": 2800,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "sub_3000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a7",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-15",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "5a7eba61-b12c-5454-88e2-795961a41e99",
+   "titlu": "Depozitar",
+   "angajator": "Beta Logistic SA",
+   "angajator_id": "f9d0deae-d019-5a31-9cdd-01ffc00aaa66",
+   "categorie_id": "logistica",
+   "categorie": "Logistică și transport",
+   "judet": null,
+   "localitate": "Sânpetru",
+   "lat": null,
+   "lng": null,
+   "tara": "RO",
+   "mod_lucru": "sediu",
+   "norma": "full_time",
+   "tip_contract": "cim_nedeterminat",
+   "nivel_experienta": "fara_experienta",
+   "experienta_ani": 0,
+   "studii": null,
+   "competente": [],
+   "responsabilitati": "Te vei alătura unei echipe prietenoase, cu program clar și instruire la început. Vei primi și vei așeza marfa în depozit și vei pregăti comenzile pentru livrare.",
+   "cerinte": "Fără experiență, învățăm noi.",
+   "beneficii": null,
+   "salariu": {
+    "min": 3900.0,
+    "max": 3900.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "net",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 3900,
+    "max": 3900,
+    "estimat": false,
+    "estimare": null
+   },
+   "benzi": [
+    "3000_4000"
+   ],
+   "sursa": "Feed angajatori (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_angajator_a/a8",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-15",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  },
+  {
+   "id": "f4908d13-4311-5894-bb6d-f63aa4dd4d5b",
+   "titlu": "Inginer mentenanță",
+   "angajator": "Epsilon Servicii SRL",
+   "angajator_id": "b5a60f1a-d450-5e80-aed1-c3cbfb522041",
+   "categorie_id": "inginerie",
+   "categorie": "Inginerie și tehnic",
+   "judet": "Argeș",
+   "localitate": "Pitești",
+   "lat": 44.86,
+   "lng": 24.87,
+   "tara": "RO",
+   "mod_lucru": null,
+   "norma": "full_time",
+   "tip_contract": null,
+   "nivel_experienta": "senior",
+   "experienta_ani": 5,
+   "studii": "superioare",
+   "competente": [],
+   "responsabilitati": "Asiguri mentenanța liniilor de producție din uzina din Pitești. Salariu brut: 9.500-11.000 lei. Minim 5 ani experiență, studii superioare tehnice.",
+   "cerinte": null,
+   "beneficii": null,
+   "salariu": {
+    "min": 9500.0,
+    "max": 11000.0,
+    "moneda": "RON",
+    "perioada": "luna",
+    "tip": "brut",
+    "negociabil": false
+   },
+   "salariu_net": {
+    "min": 5558,
+    "max": 6435,
+    "estimat": true,
+    "estimare": {
+     "metoda": [
+      "brut_la_net"
+     ],
+     "ipoteze": [
+      "normă întreagă",
+      "fără persoane în întreținere",
+      "fără deducere personală",
+      "fără scutiri sectoriale",
+      "reguli fiscale ilustrative, neconfirmate"
+     ],
+     "versiune_reguli_fiscale": "ILUSTRATIV-v0",
+     "status_reguli": "NEVERIFICAT de un contabil. Valorile sunt ilustrative și trebuie confirmate din legislația în vigoare înainte de orice utilizare reală. Nu include excepții sectoriale, deduceri personale sau plafoane."
+    }
+   },
+   "benzi": [
+    "5000_6000",
+    "6000_8000"
+   ],
+   "sursa": "Portal de cariere (exemplu)",
+   "url_original": "https://exemplu.invalid/ex_cariere_c/c1",
+   "si_pe": [],
+   "prin_agentie": false,
+   "data_publicarii": "2026-12-14",
+   "ultima_verificare": "2026-12-21",
+   "stare": "activ",
+   "verificat": true
+  }
+ ]
+}
