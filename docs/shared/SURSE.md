@@ -32,6 +32,11 @@ description: Registrul surselor de colectare ale JobLaȚintă, cu statutul jurid
 | Orange România | angajator | `activ=false`, `stare_juridica=neverificat` | Anunțurile par să fie pe `jobs.orange.ro` (link găsit pe `www.orange.ro/jobs/`). Nu am citit încă acel site: `robots.txt`, termeni, marcaj `JobPosting`. `www.orange.ro/robots.txt` nu blochează `/jobs/`. `careers.orange.com` (grup) a dat eroare 502 |
 | Vodafone (`jobs.vodafone.com`) | angajator | `activ=false`, `stare_juridica=neverificat` | **Tehnic promițător.** Verificat pe 2026-12-18: `robots.txt` permite `/careers`; există `sitemap.xml` cu ~1.100 de URL-uri (toată lumea, ~55 cu „romania” în adresă); o pagină de job din România conține marcaj `schema.org/JobPosting` (titlu, dată, descriere, tip angajare, locație, `validThrough`), limba descrierii poate fi engleza. **Termenii de utilizare nu au fost citiți** și nu am verificat dacă ei permit reutilizarea. |
 
+### Citirea termenilor (2026-12-18)
+- **Orange, `www.orange.ro/termeni-si-conditii/`:** pagina de termeni a site-ului principal spune că accesul e „limitat, în interes personal” și că utilizatorul nu are dreptul să copieze, să reproducă sau să exploateze site-ul „în scopuri comerciale” fără acordul prealabil scris al Orange. Nu am confirmat dacă se aplică și la `jobs.orange.ro`, care are probabil termeni separați. **Concluzie provizorie: fără acord scris, nu colectăm de la Orange.**
+- **Orange, `jobs.orange.ro`:** nu a putut fi citit (conexiune resetată de două ori). Nu știm dacă blocarea e a serverului sau a rețelei sesiunii.
+- **Vodafone, `jobs.vodafone.com`:** adresele `/careers/terms` și `/careers/privacy` nu afișează termeni, ci pagina de căutare joburi. Pe `www.vodafone.ro` nu am găsit pagina de termeni (adresele încercate dau 404). **Termenii nu au fost găsiți.**
+
 Constatările de mai sus sunt tehnice. Nicio sursă nu se activează până nu sunt citiți și acceptați termenii de utilizare.
 
 ## Formate de feed utile
