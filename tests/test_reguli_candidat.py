@@ -42,7 +42,7 @@ class ReguliCandidat(unittest.TestCase):
 
     def test_r13_nu_exista_interfata_sau_cod_pentru_angajatori(self):
         for f in fisiere("agents/*.py", "site/*.html", "site/js/*.js", "admin/*"):
-            if f.endswith("data.js"):
+            if f.endswith("data.js") or f.endswith("despre.html"):   # despre.html conține declarația „nu facem clasamente”
                 continue
             t = text(f).lower()
             for c in ("clasament", "lista_scurta", "lista scurta", "ranking_candidati", "candidati_pentru_angajator"):
