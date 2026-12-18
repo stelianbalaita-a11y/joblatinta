@@ -57,6 +57,12 @@ a("a12","Recepționer clinică",DELTA,"Voluntari","3.500 lei net",
 a("a13","DevOps Engineer",GAMMA,"Cluj-Napoca","10.000-12.000 lei net",
   LUNG+"Vei administra infrastructura cloud și pipeline-urile de livrare ale echipelor de produs.","Minim 4 ani experiență DevOps. Linux, Docker. Limba engleză.",
   "Zile de concediu în plus","contract pe perioadă nedeterminată","full-time","hibrid", zile=(3,4), pub="2026-12-20")
+a("a15","Contabil",BETA,"Timișoara","5.500-7.000 lei net",
+  LUNG+"Vei ține contabilitatea în partidă dublă, vei întocmi balanțele lunare și declarațiile fiscale pentru clienții firmei.","Minim 3 ani experiență în contabilitate. Cunoștințe de Excel și de programe de contabilitate. Studii superioare economice.",
+  "Tichete de masă; Program flexibil","contract pe perioadă nedeterminată","full-time","hibrid", pub="2026-12-16")
+a("a16","Asistent contabil",ZETA,"Brașov","4.000-4.800 lei net",
+  LUNG+"Vei introduce documente contabile, vei reconcilia conturile și vei sprijini echipa de contabilitate la închiderea lunii.","Minim 1 an experiență în contabilitate. Excel. Studii liceu sau superioare.",
+  "Tichete de masă","contract pe perioadă nedeterminată","full-time","la sediu", pub="2026-12-16")
 a("a14","Livrator",BETA,"Timișoara","4.200 lei net",
   LUNG+"Livrezi colete în oraș cu mașina companiei. Căutăm doar bărbați sub 35 de ani, disponibili în weekend.","Permis categoria B.",
   "","","full-time","la sediu")
