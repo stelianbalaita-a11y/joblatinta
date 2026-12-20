@@ -36,7 +36,7 @@ function textSalariu(s) {
   if (!s) return { text: "Salariu nepublicat", nota: null };
   if (s.negociabil) return { text: "Salariu negociabil", nota: null };
   let suma;
-  if (s.min && s.max) suma = `${numar(s.min)}–${numar(s.max)}`;
+  if (s.min && s.max) suma = s.min === s.max ? numar(s.min) : `${numar(s.min)}–${numar(s.max)}`;
   else if (s.min) suma = `de la ${numar(s.min)}`;
   else suma = `până la ${numar(s.max)}`;
   const moneda = s.moneda === "RON" ? "lei" : s.moneda;
@@ -170,6 +170,6 @@ function bannerDemo() {
   const b = document.createElement("div");
   b.className = "banner-demo";
   b.setAttribute("role", "note");
-  b.textContent = "Versiune de test: " + window.META.nota + " Actualizat la " + dataRo(window.META.actualizat) + ".";
+  b.textContent = "Versiune de test: " + window.META.nota + " Datele provin dintr-o simulare de câteva zile; ultima zi simulată: " + dataRo(window.META.actualizat) + ". Datele de publicare și verificare din anunțuri sunt tot simulate.";
   document.body.prepend(b);
 }
