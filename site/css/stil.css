@@ -1,4 +1,5 @@
 :root {
+  color-scheme: light; /* fără asta, într-o temă întunecată butoanele și câmpurile primesc text alb pe fundal alb */
   --fundal: #f6f7f9;
   --card: #ffffff;
   --text: #1a1d23;
@@ -24,7 +25,8 @@ body {
 }
 a { color: var(--accent); }
 h1, h2, h3 { line-height: 1.25; margin: 0 0 .5rem; }
-button, input, select { font: inherit; }
+button, input, select, textarea { font: inherit; color: var(--text); }
+input, select, textarea { background: var(--card); }
 
 /* ---------- antet ---------- */
 .antet {
