@@ -162,7 +162,12 @@ function potrivire(job, p) {
   }
 
   if (!maxim) return null;
-  return { continut: semnalContinut, scor: Math.round(100 * puncte / maxim), explicatii: exp, acoperire: Math.round(100 * maxim / Object.values(PONDERI).reduce((a, b) => a + b, 0)) };
+  // Acoperirea = ce parte din criterii s-a putut compara. Cu un profil sau anunț sărac, scorul nu poate ajunge la 100%:
+  // plafon = 60 + 40 × acoperire (profil complet → plafon 100%).
+  const total = Object.values(PONDERI).reduce((a, b) => a + b, 0);
+  const acoperire = Math.round(100 * maxim / total);
+  const brut = Math.round(100 * puncte / maxim);
+  return { continut: semnalContinut, scor: Math.min(brut, Math.round(60 + 0.4 * acoperire)), scor_brut: brut, explicatii: exp, acoperire };
 }
 
 function bannerDemo() {

@@ -23,4 +23,8 @@ const dist = run("distantaKm({lat:46.77,lng:23.59},{lat:44.43,lng:26.10})");
 assert.ok(dist > 300 && dist < 340, "Cluj–București ~320 km, calculat " + dist);
 // XSS: esc neutralizează markup
 assert.strictEqual(run("esc('<img src=x onerror=1>')"), "&lt;img src=x onerror=1&gt;");
-console.log("OK: 6 verificări");
+// profil sărac: scorul nu poate fi 100%
+ctx.j = job("Contabil");
+const sarac = run("potrivire(j, { functie: 'contabil' })");
+assert.ok(sarac.acoperire < 50 && sarac.scor < 100 && sarac.scor_brut === 100, "plafonare profil sărac: " + sarac.scor);
+console.log("OK: 7 verificări");

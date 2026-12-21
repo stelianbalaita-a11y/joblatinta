@@ -23,7 +23,7 @@
       <div class="angajator">${esc(j.angajator || "Angajator nespecificat")} · ${esc(locatie(j))}</div>
       <div class="salariu">${esc(s.text)}${s.nota ? ` <span class="eticheta atentie">${esc(s.nota)}</span>` : ""}</div>
       <ul class="explicatii">${p.explicatii.map(e => `<li>${simbol(e.ok)} ${esc(e.text)}</li>`).join("")}</ul>
-      <p class="ajutor">Scor calculat din ${p.acoperire}% dintre criterii (cele pe care le-ai completat și pe care anunțul le conține).${p.acoperire < 50 ? " <strong>Potrivire orientativă:</strong> completează mai mult profilul (competențe, localitate, salariu) pentru un scor mai de încredere." : ""}</p>
+      <p class="ajutor">Scor calculat din ${p.acoperire}% dintre criterii (cele pe care le-ai completat și pe care anunțul le conține).${p.acoperire < 50 ? " <strong>Potrivire orientativă (scor plafonat):</strong> completează mai mult profilul (competențe, localitate, salariu) pentru un scor mai de încredere." : ""}</p>
       <a class="buton" href="${esc(j.url_original)}" target="_blank" rel="noopener nofollow">Aplică pe site-ul sursei ↗</a>
     </article>`;
   }).join("");
